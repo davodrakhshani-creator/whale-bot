@@ -1,5 +1,5 @@
 {
- "balance": 1316.1641826870402,
+ "balance": 1335.9255477936817,
  "open": {
   "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|BNB|long": {
    "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|BNB|long",
@@ -48,40 +48,6 @@
    "whale_usd": 59848.0,
    "ai": null
   },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "kPEPE",
-   "src": "kPEPE",
-   "side": "short",
-   "entry": 0.0034724579499999996,
-   "whale_px": 0.0034553159569666366,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1795958878062,
-   "whale_usd": 14322.949044999998,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1795968174467
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "VVV",
-   "src": "VVV",
-   "side": "short",
-   "entry": 25.932218000000002,
-   "whale_px": 26.09269302465424,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1795968333204,
-   "whale_usd": 9675.198149999998,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1795976559287
-  },
   "0xf382f419448b471da26225c4f849bb240be5578c|BTC|long": {
    "key": "0xf382f419448b471da26225c4f849bb240be5578c|BTC|long",
    "tag": "f382",
@@ -98,38 +64,6 @@
    "ai": null,
    "steps": 4,
    "last_add": 1795980454573
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "NEAR",
-   "src": "NEAR",
-   "side": "short",
-   "entry": 3.003265416666667,
-   "whale_px": 3.0173900921552637,
-   "margin": 150,
-   "lev": 5,
-   "opened_at": 1795976241632,
-   "whale_usd": 44685.12462999999,
-   "ai": null,
-   "steps": 3,
-   "last_add": 1795977726129
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LTC|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LTC|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "LTC",
-   "src": "LTC",
-   "side": "short",
-   "entry": 44.46415675,
-   "whale_px": 44.463345000432106,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1795976932056,
-   "whale_usd": 5144.85365,
-   "ai": null
   }
  },
  "closed": [
@@ -2343,6 +2277,88 @@
    "pnl": -15.691287652540215,
    "closed_at": 1795977854752,
    "reason": "stop"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "NEAR",
+   "src": "NEAR",
+   "side": "short",
+   "entry": 3.003265416666667,
+   "whale_px": 3.0173900921552637,
+   "margin": 150,
+   "lev": 5,
+   "opened_at": 1795976241632,
+   "whale_usd": 44685.12462999999,
+   "ai": null,
+   "steps": 3,
+   "last_add": 1795977726129,
+   "exit": 2.966639725,
+   "pnl": 8.471467241143289,
+   "closed_at": 1795987108679,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LTC|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "LTC",
+   "src": "LTC",
+   "side": "short",
+   "entry": 44.46415675,
+   "whale_px": 44.463345000432106,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1795976932056,
+   "whale_usd": 5144.85365,
+   "ai": null,
+   "exit": 43.896665049999996,
+   "pnl": 2.965725639927969,
+   "closed_at": 1795987108679,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "kPEPE",
+   "src": "kPEPE",
+   "side": "short",
+   "entry": 0.0034724579499999996,
+   "whale_px": 0.0034553159569666366,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1795958878062,
+   "whale_usd": 14322.949044999998,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1795968174467,
+   "exit": 0.0034630385999999997,
+   "pnl": 0.9062943217210158,
+   "closed_at": 1795987108679,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "VVV",
+   "src": "VVV",
+   "side": "short",
+   "entry": 25.932218000000002,
+   "whale_px": 26.09269302465424,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1795968333204,
+   "whale_usd": 9675.198149999998,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1795976559287,
+   "exit": 25.52415495,
+   "pnl": 7.417877903849231,
+   "closed_at": 1795987108679,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2399,22 +2415,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1795958748650
  },
  "events": [
-  {
-   "t": 1795648568883,
-   "text": "c191 xyz:DELL را بست و فقط بخش کوچکی (233$) در جهت مخالف ماند؛ شورت/لانگ جدید کپی نشد"
-  },
-  {
-   "t": 1795649177718,
-   "text": "c191 باز کرد CRV long (~$28,552) ولی مارجین آزاد کافی نبود (آزاد 18$، لازم 50$)"
-  },
-  {
-   "t": 1795649605717,
-   "text": "c191 باز کرد xyz:HYUNDAI long (~$2,197) ولی مارجین آزاد کافی نبود (آزاد 13$، لازم 50$)"
-  },
-  {
-   "t": 1795650617824,
-   "text": "c191 باز کرد xyz:TSM short (~$3,133) ولی مارجین آزاد کافی نبود (آزاد 10$، لازم 50$)"
-  },
   {
    "t": 1795651974069,
    "text": "c191 MOVE را بست و فقط بخش کوچکی (91$) در جهت مخالف ماند؛ شورت/لانگ جدید کپی نشد"
@@ -3198,9 +3198,25 @@
   {
    "t": 1795982453799,
    "text": "f382 باز هم به BTC لانگ اضافه کرد ولی به سقف پله‌ها (4) رسیدیم؛ پله‌ی جدید نداریم"
+  },
+  {
+   "t": 1795987108679,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa NEAR شورت سود/زیان +8.47$"
+  },
+  {
+   "t": 1795987108679,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa LTC شورت سود/زیان +2.97$"
+  },
+  {
+   "t": 1795987108679,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa kPEPE شورت سود/زیان +0.91$"
+  },
+  {
+   "t": 1795987108679,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa VVV شورت سود/زیان +7.42$"
   }
  ],
- "data_ts": 1795983933378,
+ "data_ts": 1795987108679,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3226,7 +3242,11 @@
   "cO8DyyVrkjPu",
   "rSBBlF5FBEl1",
   "hp3NtOy0VzwR",
-  "21GhjqfMb0BF"
+  "21GhjqfMb0BF",
+  "AVHYBxsdyc6D",
+  "k3l7LyuK0NNO",
+  "2oYQTMOrf2nd",
+  "jwhe00n9bGdG"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
