@@ -268,8 +268,6 @@ def apply_manual_closes(st, marks, now):
         note = "این پوزیشن روی سرور از قبل بسته بود."
         if p and int(p["opened_at"]) == opened:
             px = marks.get(p["coin"]) or p["entry"]
-            if key.count("|") >= 2:
-                st.setdefault("stopped", {})[key] = now  # do not re-copy until the whale is flat
             close_paper(st, key, px, now, "manual")
             st["dirty"] = True
             note = "پوزیشن روی سرور بسته شد."
@@ -312,8 +310,6 @@ def apply_relay_closes(st, cfg, marks, now):
         p = st["open"].get(key)
         if p and int(p["opened_at"]) == opened:
             px = marks.get(p["coin"]) or p["entry"]
-            if key.count("|") >= 2:
-                st.setdefault("stopped", {})[key] = now
             close_paper(st, key, px, now, "manual")
             st["dirty"] = True
     st["relay_done"] = done[-300:]
@@ -727,11 +723,18 @@ def main():
         apply_manual_closes(st, marks, now)
     except Exception as e:
         print("manual close failed", e, file=sys.stderr)
+    if not st.get("stopped_cleanup_v1"):  # manual closes must not block fresh copies; only real stop-outs do
+        manual = {c["key"] for c in st["closed"] if c.get("reason") == "manual" and c.get("key")}
+        stop_hit = {c["key"] for c in st["closed"] if c.get("reason") == "stop" and c.get("key")}
+        for k in list(st.get("stopped", {})):
+            if k in manual and k not in stop_hit:
+                st["stopped"].pop(k, None)
+        st["stopped_cleanup_v1"] = True
+        st["dirty"] = True
     cb = cfg["settings"].get("close_batch")
     if cb and st.get("close_batch_done") != cb["id"]:  # one-shot: close every open copy except the listed keys
         for k in [k for k in st["open"] if k not in cb["keep"]]:
             p = st["open"][k]
-            st.setdefault("stopped", {})[k] = now
             close_paper(st, k, marks.get(p["coin"]) or p["entry"], now, "manual")
         st["close_batch_done"] = cb["id"]
         st["dirty"] = True
