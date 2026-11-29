@@ -1,5 +1,5 @@
 {
- "balance": 1331.8554703395805,
+ "balance": 1316.1641826870402,
  "open": {
   "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|BNB|long": {
    "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|BNB|long",
@@ -81,21 +81,6 @@
    "ai": null,
    "steps": 2,
    "last_add": 1795976559287
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PONS|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PONS|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "PONS",
-   "src": "PONS",
-   "side": "short",
-   "entry": 0.1093121965,
-   "whale_px": 0.10940388876710613,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1795971909684,
-   "whale_usd": 3493.59438,
-   "ai": null
   },
   "0xf382f419448b471da26225c4f849bb240be5578c|BTC|long": {
    "key": "0xf382f419448b471da26225c4f849bb240be5578c|BTC|long",
@@ -2339,6 +2324,25 @@
    "pnl": 6.679617835251065,
    "closed_at": 1795947653380,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PONS|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "PONS",
+   "src": "PONS",
+   "side": "short",
+   "entry": 0.1093121965,
+   "whale_px": 0.10940388876710613,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1795971909684,
+   "whale_usd": 3493.59438,
+   "ai": null,
+   "exit": 0.116074812,
+   "pnl": -15.691287652540215,
+   "closed_at": 1795977854752,
+   "reason": "stop"
   }
  ],
  "pending": {
@@ -2395,10 +2399,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1795958748650
  },
  "events": [
-  {
-   "t": 1795648058108,
-   "text": "کپی مجازی باز شد: c191 GRAM لانگ ورود 0.959783 (حجم نهنگ ~$6,000)"
-  },
   {
    "t": 1795648141973,
    "text": "9aa5 باز کرد xyz:SKHX long (~$20,353) ولی مارجین آزاد کافی نبود (آزاد 23$، لازم 50$)"
@@ -3194,16 +3194,21 @@
   {
    "t": 1795977726129,
    "text": "پله‌ی جدید: c6aa به NEAR شورت اضافه کرد (~$6,016) ← ما هم 50$ اضافه کردیم؛ پله 3، مارجین کل 150$، میانگین ورود 3.00327"
+  },
+  {
+   "t": 1795977854752,
+   "text": "کپی مجازی بسته شد (استاپ): c6aa PONS شورت سود/زیان -15.69$"
   }
  ],
- "data_ts": 1795977765848,
+ "data_ts": 1795977854752,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
   "0xa70ac79d24b8ea7dc8899d6c2df26488130b4be9|xyz:SKHY|short": 1795652504247,
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SILVER|short": 1795744765496,
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SPCX|short": 1795750018791,
-  "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SKHX|short": 1795767340979
+  "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SKHX|short": 1795767340979,
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PONS|short": 1795977854752
  },
  "relay_done": [
   "C723A688wiCA",
