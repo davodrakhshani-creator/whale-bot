@@ -1,5 +1,5 @@
 {
- "balance": 1330.8306527966624,
+ "balance": 1345.4217903966173,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
@@ -17,23 +17,6 @@
    "ai": null,
    "steps": 4,
    "last_add": 1796028397744
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 66.38424541666667,
-   "whale_px": 66.52038264024563,
-   "margin": 150,
-   "lev": 5,
-   "opened_at": 1796027891821,
-   "whale_usd": 37740.12844,
-   "ai": null,
-   "steps": 3,
-   "last_add": 1796030526093
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short",
@@ -2621,6 +2604,27 @@
    "pnl": 0.7785558956695208,
    "closed_at": 1796017369207,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 66.38424541666667,
+   "whale_px": 66.52038264024563,
+   "margin": 150,
+   "lev": 5,
+   "opened_at": 1796027891821,
+   "whale_usd": 37740.12844,
+   "ai": null,
+   "steps": 3,
+   "last_add": 1796030526093,
+   "exit": 65.03300404999999,
+   "pnl": 14.591137599954967,
+   "closed_at": 1796044386903,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2653,10 +2657,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1795958748650
  },
  "events": [
-  {
-   "t": 1795758427985,
-   "text": "کپی مجازی باز شد: 9aa5 ZEC شورت ورود 760.867 (حجم نهنگ ~$3,046)"
-  },
   {
    "t": 1795764635439,
    "text": "کپی مجازی باز شد: f382 xyz:GOOGL لانگ ورود 280.384 (حجم نهنگ ~$4,204)"
@@ -3452,9 +3452,13 @@
   {
    "t": 1796043601818,
    "text": "پله‌ی جدید: a3b7 به HYPE لانگ اضافه کرد (~$9,999) ← ما هم 50$ اضافه کردیم؛ پله 2، مارجین کل 100$، میانگین ورود 65.2236"
+  },
+  {
+   "t": 1796044386903,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa HYPE شورت سود/زیان +14.59$"
   }
  ],
- "data_ts": 1796044288028,
+ "data_ts": 1796044386903,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3511,7 +3515,8 @@
   "ZRKZr1ZoC0sP",
   "3L2BVv6kSsW7",
   "f0sCqLwySQMO",
-  "V6WrCZzRJaJj"
+  "V6WrCZzRJaJj",
+  "EFFL9pZ8UdX9"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
