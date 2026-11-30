@@ -1,5 +1,5 @@
 {
- "balance": 1370.631106932825,
+ "balance": 1385.5721733815765,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
@@ -31,21 +31,6 @@
    "lev": 5,
    "opened_at": 1796029134243,
    "whale_usd": 4239.843672,
-   "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "MON",
-   "src": "MON",
-   "side": "short",
-   "entry": 0.0092632202,
-   "whale_px": 0.009273561794376897,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796034667749,
-   "whale_usd": 9537.255524000004,
    "ai": null
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
@@ -145,21 +130,6 @@
    "ai": null,
    "steps": 3,
    "last_add": 1796049568565
-  },
-  "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long": {
-   "key": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long",
-   "tag": "f329",
-   "group": "تریدر جدید",
-   "coin": "xyz:GOOGL",
-   "src": "xyz:GOOGL",
-   "side": "long",
-   "entry": 285.7807085,
-   "whale_px": 285.88988529999995,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796052746122,
-   "whale_usd": 28588.988529999995,
-   "ai": null
   },
   "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|xyz:CL|short": {
    "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|xyz:CL|short",
@@ -2693,6 +2663,44 @@
    "pnl": 25.209316536207698,
    "closed_at": 1796047688474,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "MON",
+   "src": "MON",
+   "side": "short",
+   "entry": 0.0092632202,
+   "whale_px": 0.009273561794376897,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796034667749,
+   "whale_usd": 9537.255524000004,
+   "ai": null,
+   "exit": 0.0089096721,
+   "pnl": 9.316716929065338,
+   "closed_at": 1796061832876,
+   "reason": "manual"
+  },
+  {
+   "key": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long",
+   "tag": "f329",
+   "group": "تریدر جدید",
+   "coin": "xyz:GOOGL",
+   "src": "xyz:GOOGL",
+   "side": "long",
+   "entry": 285.7807085,
+   "whale_px": 285.88988529999995,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796052746122,
+   "whale_usd": 28588.988529999995,
+   "ai": null,
+   "exit": 292.4672335,
+   "pnl": 5.6243495196860165,
+   "closed_at": 1796061832876,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2725,14 +2733,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795778895599,
-   "text": "کپی مجازی باز شد: c6aa TRX شورت ورود 0.305093 (حجم نهنگ ~$18,855)"
-  },
-  {
-   "t": 1795779176617,
-   "text": "c6aa باز کرد BTC short (~$9,544) ولی مارجین آزاد کافی نبود (آزاد 45$، لازم 50$)"
-  },
   {
    "t": 1795779292439,
    "text": "c6aa باز کرد BTC short (~$28,569) ولی مارجین آزاد کافی نبود (آزاد 40$، لازم 50$)"
@@ -3524,9 +3524,17 @@
   {
    "t": 1796056807914,
    "text": "کپی مجازی باز شد: 1363 xyz:CL شورت ورود 83.6879 (حجم نهنگ ~$10,000)"
+  },
+  {
+   "t": 1796061832876,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa MON شورت سود/زیان +9.32$"
+  },
+  {
+   "t": 1796061832876,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): f329 xyz:GOOGL لانگ سود/زیان +5.62$"
   }
  ],
- "data_ts": 1796060542603,
+ "data_ts": 1796061832876,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3589,7 +3597,9 @@
   "zcVl4jJlfmfj",
   "KggRqDbXo8WE",
   "mqiqhOpqr8Zi",
-  "yCgVZHmcGdn9"
+  "yCgVZHmcGdn9",
+  "m4yld1U2rV5Z",
+  "NKFwyKbm75yd"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
