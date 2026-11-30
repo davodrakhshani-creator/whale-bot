@@ -592,7 +592,7 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
     if (loadErr) { banner.hidden = false; txt.textContent = "تازه‌سازی صفحه خطا داد (" + loadErr + "). داده‌ی قبلی نشان داده می‌شه."; }
     else if (stale) { banner.hidden = false; txt.textContent = "ربات حدود " + ago(DATA.updated).replace(" پیش", "") + " است که چیزی ننوشته (معمولاً هر نیم ساعت حداقل یک‌بار می‌نویسه). احتمالاً اجرای GitHub متوقف شده؛ از تب Actions → whale-bot می‌شه دید و با Run workflow دوباره روشنش کرد."; }
     else banner.hidden = true;
-    $("updated").textContent = "داده‌ی ربات: " + ago(DATA.updated) + " · نسخه‌ی صفحه ۴۰";
+    $("updated").textContent = "داده‌ی ربات: " + ago(DATA.updated) + " · نسخه‌ی صفحه ۴۱";
   }
   function renderFeed(set, feedId, flt) {
     var all = [];
@@ -1033,7 +1033,7 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
     var box = $("po-list"), note = $("po-note"); if (!box) return;
     getJson("postmortem.json?t=" + Date.now()).catch(function () { return getJson(RAW.replace("data.json", "postmortem.json") + "?t=" + Date.now()); }).then(function (P) {
       box.textContent = "";
-      note.textContent = "تحلیل‌شده: " + P.done + " از " + P.total + " پوزیشن بسته‌شده" + (P.done < P.total ? " (بقیه تا چند ساعت دیگه؛ هر پوزیشن بعد از ۳ ساعت از بسته شدنش بررسی می‌شه)" : " · کامل");
+      note.textContent = "تحلیل‌شده: " + P.done + " از " + P.total + " پوزیشن بسته‌شده" + (P.done < P.total ? " (در حال تکمیل؛ هر پوزیشن همون لحظه‌ی بسته شدن بررسی می‌شه و بخش «بعد از خروج» ۳ ساعت بعد کامل می‌شه)" : " · کامل");
       var FA = P.tagfa || {};
       Object.keys(P.wallets).sort(function (a, b) { return P.wallets[b].l - P.wallets[a].l; }).forEach(function (t) {
         var w = P.wallets[t], c = el("article", "card"), r1 = el("div", "row");
@@ -1052,7 +1052,7 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
       if (!Object.keys(P.wallets).length) box.appendChild(el("p", "empty", "هنوز تحلیلی آماده نیست."));
     }).catch(function () { box.textContent = ""; note.textContent = ""; box.appendChild(el("p", "empty", "فایل کالبدشکافی هنوز ساخته نشده؛ ربات تا چند دقیقه‌ی دیگه شروع می‌کنه.")); });
   }
-  loadPost(); setInterval(loadPost, 900000);
+  loadPost(); setInterval(loadPost, 120000);
   updateNet(); load(); pullLive(); loadTraders(); setInterval(loadTraders, 600000); setInterval(pullLive, 30000); setInterval(load, 60000); setInterval(function () { if (DATA) renderAll(); }, 30000);
 })();
 </script>

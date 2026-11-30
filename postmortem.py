@@ -4,7 +4,7 @@ import json, os, time, statistics
 
 H = 3600 * 1000
 OUT_NAME = "postmortem.json"
-PER_RUN = 8
+PER_RUN = 20
 
 TAG_FA = {
     "against_24h": "خلاف روند ۲۴ساعته‌ی کوین وارد شده (چاقو در حال افتادن)",
@@ -34,11 +34,11 @@ def _candles(post, coin, start, end):
     return [{"t": int(x["t"]), "o": float(x["o"]), "h": float(x["h"]), "l": float(x["l"]), "c": float(x["c"])} for x in a]
 
 
-def analyze(post, c, med_usd, btc_cache):
+def analyze(post, c, med_usd, btc_cache, now):
     d = 1 if c["side"] == "long" else -1
     o, cl = int(c["opened_at"]), int(c["closed_at"])
     e = float(c["entry"])
-    cs = _candles(post, c["coin"], o - 26 * H, min(cl + 3 * H, int(time.time() * 1000)))
+    cs = _candles(post, c["coin"], o - 26 * H, min(cl + 3 * H, now))
     if len(cs) < 8:
         raise ValueError("no candles")
     p4, p24 = _px_at(cs, o - 4 * H), _px_at(cs, o - 24 * H)
@@ -50,8 +50,9 @@ def analyze(post, c, med_usd, btc_cache):
         hi, lo = max(x["h"] for x in hold), min(x["l"] for x in hold)
         f["mfe"] = round(100 * (max(0, (hi / e - 1)) if d == 1 else max(0, (1 - lo / e))), 2)
         f["mae"] = round(100 * (max(0, (1 - lo / e)) if d == 1 else max(0, (hi / e - 1))), 2)
-    after = _px_at(cs, cl + 3 * H)
     ex = float(c["exit"])
+    pend = now < cl + 3 * H
+    after = None if pend else _px_at(cs, cl + 3 * H)
     f["post3"] = round(100 * d * (after / ex - 1), 2) if after else None
     wp = float(c.get("whale_px") or e)
     f["slip"] = round(100 * d * (e / wp - 1), 3)
@@ -76,7 +77,7 @@ def analyze(post, c, med_usd, btc_cache):
     if med_usd and c.get("whale_usd") and c["whale_usd"] < 0.5 * med_usd: tags.append("weak_conviction")
     if c["reason"] == "whale" and c["pnl"] < 0: tags.append("whale_exit_loss")
     if c["reason"] == "stop": tags.append("our_stop_only")
-    return f, tags
+    return f, tags, pend
 
 
 def run(post, st, root, now):
@@ -91,20 +92,30 @@ def run(post, st, root, now):
     for t in {c["tag"] for c in closed}:
         v = [c["whale_usd"] for c in closed if c["tag"] == t and c.get("whale_usd")]
         meds[t] = statistics.median(v) if v else None
-    todo = [c for c in sorted(closed, key=lambda c: -c["closed_at"]) if f"{c['key']}|{c['opened_at']}|{c['closed_at']}" not in rows
-            and now - int(c["closed_at"]) > 3 * H]   # need 3h after exit for the 'after' check
+    def need(c):
+        i = f"{c['key']}|{c['opened_at']}|{c['closed_at']}"
+        r = rows.get(i)
+        if r is None:
+            return True
+        if r.get("pend") and now >= int(c["closed_at"]) + 3 * H:   # fill in the 'what happened after exit' part
+            return True
+        if r.get("err") and r.get("tries", 1) < 4 and now - r.get("at", 0) > 20 * 60000:
+            return True
+        return False
+    todo = [c for c in sorted(closed, key=lambda c: -c["closed_at"]) if need(c)]
     btc, changed = {}, False
     for c in todo[:PER_RUN]:
         i = f"{c['key']}|{c['opened_at']}|{c['closed_at']}"
-        base = {"id": i, "tag": c["tag"], "coin": c["coin"], "side": c["side"], "pnl": round(c["pnl"], 2), "reason": c["reason"], "opened_at": c["opened_at"], "closed_at": c["closed_at"]}
+        prev = rows.get(i, {})
+        base = {"id": i, "tag": c["tag"], "coin": c["coin"], "side": c["side"], "pnl": round(c["pnl"], 2), "reason": c["reason"], "opened_at": c["opened_at"], "closed_at": c["closed_at"], "at": now}
         try:
-            f, tags = analyze(post, c, meds.get(c["tag"]), btc)
-            base.update({"f": f, "tags": tags})
+            f, tags, pend = analyze(post, c, meds.get(c["tag"]), btc, now)
+            base.update({"f": f, "tags": tags, "pend": pend})
         except Exception as e:
-            base.update({"f": None, "tags": [], "err": str(e)[:60]})
+            base.update({"f": None, "tags": [], "err": str(e)[:60], "tries": prev.get("tries", 0) + 1})
         rows[i] = base
         changed = True
-    if not changed and cur.get("updated") and now - cur["updated"] < H:
+    if not changed and cur.get("updated") and now - cur["updated"] < 5 * 60000:
         return False
     rl = sorted(rows.values(), key=lambda r: -r["closed_at"])
     ok = [r for r in rl if r.get("f")]
