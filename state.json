@@ -1,5 +1,5 @@
 {
- "balance": 1407.7474726569715,
+ "balance": 1404.2019059169822,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
@@ -34,23 +34,6 @@
    "ai": null,
    "steps": 2,
    "last_add": 1796036433250
-  },
-  "0xa3b7226dea54ab25133e1e80fbf22adefa917ade|HYPE|long": {
-   "key": "0xa3b7226dea54ab25133e1e80fbf22adefa917ade|HYPE|long",
-   "tag": "a3b7",
-   "group": "تریدر جدید",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "long",
-   "entry": 64.9323488625,
-   "whale_px": 65.23,
-   "margin": 200,
-   "lev": 5,
-   "opened_at": 1796041591328,
-   "whale_usd": 39994.6328,
-   "ai": null,
-   "steps": 4,
-   "last_add": 1796046569384
   }
  },
  "closed": [
@@ -2725,6 +2708,27 @@
    "pnl": 3.019399066927261,
    "closed_at": 1796061924743,
    "reason": "manual"
+  },
+  {
+   "key": "0xa3b7226dea54ab25133e1e80fbf22adefa917ade|HYPE|long",
+   "tag": "a3b7",
+   "group": "تریدر جدید",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "long",
+   "entry": 64.9323488625,
+   "whale_px": 65.23,
+   "margin": 200,
+   "lev": 5,
+   "opened_at": 1796041591328,
+   "whale_usd": 39994.6328,
+   "ai": null,
+   "steps": 4,
+   "last_add": 1796046569384,
+   "exit": 64.760566,
+   "pnl": -3.5455667399892605,
+   "closed_at": 1796064661681,
+   "reason": "whale"
   }
  ],
  "pending": {
@@ -2752,15 +2756,11 @@
   "0xbd8a4f1170abd4fcb3422d60ea1d005eb2bddcf1": 1796049995776,
   "0xa70ac79d24b8ea7dc8899d6c2df26488130b4be9": 1795658463052,
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37": 1795658730037,
-  "0xa3b7226dea54ab25133e1e80fbf22adefa917ade": 1796063764386,
+  "0xa3b7226dea54ab25133e1e80fbf22adefa917ade": 1796064661681,
   "0x13639fb4a6ba5de085420b998493cc1b6911e5aa": 1796056807914,
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795784713668,
-   "text": "کپی مجازی بسته شد (نهنگ بست): 1363 ZEC شورت سود/زیان -8.09$"
-  },
   {
    "t": 1795785163615,
    "text": "کپی مجازی باز شد: c6aa ADA شورت ورود 0.152049 (حجم نهنگ ~$9,507)"
@@ -3556,9 +3556,13 @@
   {
    "t": 1796061924743,
    "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa CRV شورت سود/زیان +3.02$"
+  },
+  {
+   "t": 1796064661681,
+   "text": "کپی مجازی بسته شد (نهنگ بست): a3b7 HYPE لانگ سود/زیان -3.55$"
   }
  ],
- "data_ts": 1796063783881,
+ "data_ts": 1796064705147,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
