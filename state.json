@@ -1,37 +1,6 @@
 {
- "balance": 1324.7932307406052,
- "open": {
-  "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|BTC|long": {
-   "key": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|BTC|long",
-   "tag": "f329",
-   "group": "تریدر جدید",
-   "coin": "BTC",
-   "src": "BTC",
-   "side": "long",
-   "entry": 59799.43445,
-   "whale_px": 59848.0,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1795958748650,
-   "whale_usd": 59848.0,
-   "ai": null
-  },
-  "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|ETH|long": {
-   "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|ETH|long",
-   "tag": "1363",
-   "group": "تریدر جدید",
-   "coin": "ETH",
-   "src": "ETH",
-   "side": "long",
-   "entry": 1636.940935,
-   "whale_px": 1636.6,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1795990460227,
-   "whale_usd": 16365.999999999998,
-   "ai": null
-  }
- },
+ "balance": 1330.8306527966624,
+ "open": {},
  "closed": [
   {
    "key": "0xf382f419448b471da26225c4f849bb240be5578c|BTC|short",
@@ -2468,6 +2437,44 @@
    "pnl": -2.410586292729183,
    "closed_at": 1796005034263,
    "reason": "whale"
+  },
+  {
+   "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|ETH|long",
+   "tag": "1363",
+   "group": "تریدر جدید",
+   "coin": "ETH",
+   "src": "ETH",
+   "side": "long",
+   "entry": 1636.940935,
+   "whale_px": 1636.6,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1795990460227,
+   "whale_usd": 16365.999999999998,
+   "ai": null,
+   "exit": 1672.8479949999999,
+   "pnl": 5.258866160387726,
+   "closed_at": 1796017369207,
+   "reason": "manual"
+  },
+  {
+   "key": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|BTC|long",
+   "tag": "f329",
+   "group": "تریدر جدید",
+   "coin": "BTC",
+   "src": "BTC",
+   "side": "long",
+   "entry": 59799.43445,
+   "whale_px": 59848.0,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1795958748650,
+   "whale_usd": 59848.0,
+   "ai": null,
+   "exit": 60039.48275,
+   "pnl": 0.7785558956695208,
+   "closed_at": 1796017369207,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2494,14 +2501,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1795958748650
  },
  "events": [
-  {
-   "t": 1795658945503,
-   "text": "کپی مجازی بسته شد (نهنگ از لیست حذف شد): c191 xyz:NVDA شورت سود/زیان -0.30$"
-  },
-  {
-   "t": 1795658945503,
-   "text": "کپی مجازی بسته شد (نهنگ از لیست حذف شد): c191 HYPE لانگ سود/زیان -1.44$"
-  },
   {
    "t": 1795658945503,
    "text": "کپی مجازی بسته شد (نهنگ از لیست حذف شد): c191 xyz:TSM شورت سود/زیان +0.58$"
@@ -3293,9 +3292,17 @@
   {
    "t": 1796005034263,
    "text": "کپی مجازی بسته شد (نهنگ بست): a3b7 HYPE لانگ سود/زیان -2.41$"
+  },
+  {
+   "t": 1796017369207,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): 1363 ETH لانگ سود/زیان +5.26$"
+  },
+  {
+   "t": 1796017369207,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): f329 BTC لانگ سود/زیان +0.78$"
   }
  ],
- "data_ts": 1796014465588,
+ "data_ts": 1796017369207,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3339,7 +3346,13 @@
   "cYZvY8g6pCVQ",
   "MudEA3OhuJHk",
   "cdv4d67abgbR",
-  "vGPItKoTPrlG"
+  "vGPItKoTPrlG",
+  "hIg00H25oD24",
+  "idNAGkklYRKT",
+  "W0RBULkleYzW",
+  "Y38WLRhgDWVB",
+  "HocnjgXQT5S9",
+  "mEsMG6e2vZXE"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
