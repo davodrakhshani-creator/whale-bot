@@ -1,5 +1,5 @@
 {
- "balance": 1385.5721733815765,
+ "balance": 1407.7474726569715,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
@@ -18,21 +18,6 @@
    "steps": 4,
    "last_add": 1796028397744
   },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|CRV|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|CRV|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "CRV",
-   "src": "CRV",
-   "side": "short",
-   "entry": 0.17091870900000003,
-   "whale_px": 0.1710248831017958,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796029134243,
-   "whale_usd": 4239.843672,
-   "ai": null
-  },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
    "tag": "c6aa",
@@ -50,36 +35,6 @@
    "steps": 2,
    "last_add": 1796036433250
   },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "kPEPE",
-   "src": "kPEPE",
-   "side": "short",
-   "entry": 0.0035309404,
-   "whale_px": 0.0035332168847072728,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796035985514,
-   "whale_usd": 2057.1484,
-   "ai": null
-  },
-  "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|HYPE|short": {
-   "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|HYPE|short",
-   "tag": "1363",
-   "group": "تریدر جدید",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 65.42686605,
-   "whale_px": 65.43714955414013,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796039038595,
-   "whale_usd": 10273.63248,
-   "ai": null
-  },
   "0xa3b7226dea54ab25133e1e80fbf22adefa917ade|HYPE|long": {
    "key": "0xa3b7226dea54ab25133e1e80fbf22adefa917ade|HYPE|long",
    "tag": "a3b7",
@@ -96,55 +51,6 @@
    "ai": null,
    "steps": 4,
    "last_add": 1796046569384
-  },
-  "0x9aa589355bf745db9784c8ef3c646360f11b58af|BTC|short": {
-   "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|BTC|short",
-   "tag": "9aa5",
-   "group": "نهنگ",
-   "coin": "BTC",
-   "src": "BTC",
-   "side": "short",
-   "entry": 59170.368562500014,
-   "whale_px": 59009.21722218334,
-   "margin": 200,
-   "lev": 5,
-   "opened_at": 1796048562858,
-   "whale_usd": 1012483.2065500001,
-   "ai": null,
-   "steps": 4,
-   "last_add": 1796049814970
-  },
-  "0x9aa589355bf745db9784c8ef3c646360f11b58af|ETH|short": {
-   "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|ETH|short",
-   "tag": "9aa5",
-   "group": "نهنگ",
-   "coin": "ETH",
-   "src": "ETH",
-   "side": "short",
-   "entry": 1644.256575,
-   "whale_px": 1635.9097653631284,
-   "margin": 150,
-   "lev": 5,
-   "opened_at": 1796048748557,
-   "whale_usd": 301406.78346999997,
-   "ai": null,
-   "steps": 3,
-   "last_add": 1796049568565
-  },
-  "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|xyz:CL|short": {
-   "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|xyz:CL|short",
-   "tag": "1363",
-   "group": "تریدر جدید",
-   "coin": "xyz:CL",
-   "src": "xyz:CL",
-   "side": "short",
-   "entry": 83.6878861,
-   "whale_px": 83.709,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796056807914,
-   "whale_usd": 9999.960849000001,
-   "ai": null
   }
  },
  "closed": [
@@ -2701,6 +2607,124 @@
    "pnl": 5.6243495196860165,
    "closed_at": 1796061832876,
    "reason": "manual"
+  },
+  {
+   "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|BTC|short",
+   "tag": "9aa5",
+   "group": "نهنگ",
+   "coin": "BTC",
+   "src": "BTC",
+   "side": "short",
+   "entry": 59170.368562500014,
+   "whale_px": 59009.21722218334,
+   "margin": 200,
+   "lev": 5,
+   "opened_at": 1796048562858,
+   "whale_usd": 1012483.2065500001,
+   "ai": null,
+   "steps": 4,
+   "last_add": 1796049814970,
+   "exit": 58645.5884,
+   "pnl": 7.9689689662098875,
+   "closed_at": 1796061924743,
+   "reason": "manual"
+  },
+  {
+   "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|ETH|short",
+   "tag": "9aa5",
+   "group": "نهنگ",
+   "coin": "ETH",
+   "src": "ETH",
+   "side": "short",
+   "entry": 1644.256575,
+   "whale_px": 1635.9097653631284,
+   "margin": 150,
+   "lev": 5,
+   "opened_at": 1796048748557,
+   "whale_usd": 301406.78346999997,
+   "ai": null,
+   "steps": 3,
+   "last_add": 1796049568565,
+   "exit": 1638.0412649999998,
+   "pnl": 2.1600091894874764,
+   "closed_at": 1796061924743,
+   "reason": "manual"
+  },
+  {
+   "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|xyz:CL|short",
+   "tag": "1363",
+   "group": "تریدر جدید",
+   "coin": "xyz:CL",
+   "src": "xyz:CL",
+   "side": "short",
+   "entry": 83.6878861,
+   "whale_px": 83.709,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796056807914,
+   "whale_usd": 9999.960849000001,
+   "ai": null,
+   "exit": 83.19395069999999,
+   "pnl": 1.2505283680179258,
+   "closed_at": 1796061924743,
+   "reason": "manual"
+  },
+  {
+   "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|HYPE|short",
+   "tag": "1363",
+   "group": "تریدر جدید",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 65.42686605,
+   "whale_px": 65.43714955414013,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796039038595,
+   "whale_usd": 10273.63248,
+   "ai": null,
+   "exit": 64.34679824999999,
+   "pnl": 3.9020041850033285,
+   "closed_at": 1796061924743,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "kPEPE",
+   "src": "kPEPE",
+   "side": "short",
+   "entry": 0.0035309404,
+   "whale_px": 0.0035332168847072728,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796035985514,
+   "whale_usd": 2057.1484,
+   "ai": null,
+   "exit": 0.0034730416,
+   "pnl": 3.8743894997491375,
+   "closed_at": 1796061924743,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|CRV|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "CRV",
+   "src": "CRV",
+   "side": "short",
+   "entry": 0.17091870900000003,
+   "whale_px": 0.1710248831017958,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796029134243,
+   "whale_usd": 4239.843672,
+   "ai": null,
+   "exit": 0.16870059499999998,
+   "pnl": 3.019399066927261,
+   "closed_at": 1796061924743,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2733,30 +2757,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795779292439,
-   "text": "c6aa باز کرد BTC short (~$28,569) ولی مارجین آزاد کافی نبود (آزاد 40$، لازم 50$)"
-  },
-  {
-   "t": 1795779386654,
-   "text": "c6aa باز کرد BTC short (~$19,044) ولی مارجین آزاد کافی نبود (آزاد 44$، لازم 50$)"
-  },
-  {
-   "t": 1795779433564,
-   "text": "c6aa باز کرد BTC short (~$28,563) ولی مارجین آزاد کافی نبود (آزاد 47$، لازم 50$)"
-  },
-  {
-   "t": 1795779465841,
-   "text": "c6aa باز کرد SOL short (~$9,538) ولی مارجین آزاد کافی نبود (آزاد 47$، لازم 50$)"
-  },
-  {
-   "t": 1795779918337,
-   "text": "کپی مجازی باز شد: c6aa BTC شورت ورود 61564 (حجم نهنگ ~$28,550)"
-  },
-  {
-   "t": 1795784434823,
-   "text": "c6aa باز کرد ADA short (~$9,534) ولی مارجین آزاد کافی نبود (آزاد -4$، لازم 50$)"
-  },
   {
    "t": 1795784713668,
    "text": "کپی مجازی بسته شد (نهنگ بست): 1363 ZEC شورت سود/زیان -8.09$"
@@ -3532,9 +3532,33 @@
   {
    "t": 1796061832876,
    "text": "کپی مجازی بسته شد (دستی؛ تو بستی): f329 xyz:GOOGL لانگ سود/زیان +5.62$"
+  },
+  {
+   "t": 1796061924743,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): 9aa5 BTC شورت سود/زیان +7.97$"
+  },
+  {
+   "t": 1796061924743,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): 9aa5 ETH شورت سود/زیان +2.16$"
+  },
+  {
+   "t": 1796061924743,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): 1363 xyz:CL شورت سود/زیان +1.25$"
+  },
+  {
+   "t": 1796061924743,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): 1363 HYPE شورت سود/زیان +3.90$"
+  },
+  {
+   "t": 1796061924743,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa kPEPE شورت سود/زیان +3.87$"
+  },
+  {
+   "t": 1796061924743,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa CRV شورت سود/زیان +3.02$"
   }
  ],
- "data_ts": 1796061832876,
+ "data_ts": 1796061924743,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3599,7 +3623,20 @@
   "mqiqhOpqr8Zi",
   "yCgVZHmcGdn9",
   "m4yld1U2rV5Z",
-  "NKFwyKbm75yd"
+  "NKFwyKbm75yd",
+  "9qfT8JwAC5M1",
+  "99lL9w5zeU6p",
+  "YZzBhUMTkzrZ",
+  "Tje2P37W24i1",
+  "jJwHNIs5OgiF",
+  "dTKHDEEfE0ut",
+  "x01t1sv6TcBg",
+  "6cvSj8h0qgd9",
+  "YF9bFyVSoQoG",
+  "85ztDZDsAYiF",
+  "dTUCopnlaQfQ",
+  "5NLce3pRl0FJ",
+  "Lfa8DhHqC3aQ"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
