@@ -142,6 +142,7 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
     <button role="tab" id="t-feed" aria-selected="true">پوزیشن</button>
     <button role="tab" id="t-wallets" aria-selected="false">سابقه‌ی نهنگ‌ها</button>
     <button role="tab" id="t-traders" aria-selected="false">سابقه تریدرها جدید</button>
+    <button role="tab" id="t-post" aria-selected="false">کالبدشکافی باخت</button>
     <button role="tab" id="t-paper" aria-selected="false">والت</button>
     <button role="tab" id="t-hw" aria-selected="false">تریدرهای وین‌ریت بالا</button>
     <button role="tab" id="t-scalp" aria-selected="false">اسکلپ</button>
@@ -201,6 +202,13 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
     <p class="sub" id="tr-note">در حال خواندن...</p>
     <div class="list" id="tr-list"></div>
     <p class="sub">درصد باخت یعنی چند درصدِ پوزیشن‌های بسته‌شده‌ی ۹۰ روز اخیر با ضرر بسته شده (کارمزد حساب شده). این کیف‌پول‌ها از دسته‌ی حساب‌های کوچک (نهنگ نیستن) و فعال‌ان. رتبه‌بندی با درصد باخت تعدیل‌شده انجام می‌شه (تعداد پوزیشن کم، رتبه رو بالا نمی‌بره). فقط تریدرهایی که حداقل ۲۵ پوزیشن بسته دارن رتبه می‌گیرن، چون با تعداد کم، درصد باخت گول‌زنکه. این یه آمار گذشته‌ست و تضمین نیست.</p>
+  </section>
+
+  <section class="view" id="v-post" hidden>
+    <h2>کالبدشکافی باخت‌ها</h2>
+    <p class="sub" id="po-note">در حال خواندن...</p>
+    <div class="list" id="po-list"></div>
+    <p class="sub">برای هر پوزیشن بسته‌شده (هم باخت، هم برد) وضعیت بازار قبل و بعد از ورود از روی نمودار بازسازی می‌شه. «در X٪ باخت‌ها / Y٪ بردها» یعنی اون نشونه چند درصد از باخت‌ها و چند درصد از بردهای همون کیف‌پول دیده شده. اگه فقط توی باخت‌ها پررنگه، می‌تونه دلیل واقعی باشه؛ اگه توی بردها هم هست، دلیل نیست. فقط توضیح دلیل‌هاییه که با داده‌ی بازار قابل اندازه‌گیریه (اخبار و تحلیل ذهنی نهنگ رو نمی‌شه دید). نمونه‌ها کمن؛ تا آخر ماه نتیجه‌گیری نکن و فعلاً هیچ فیلتری اعمال نمی‌شه.</p>
   </section>
 
   <section class="view" id="v-paper" hidden>
@@ -584,7 +592,7 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
     if (loadErr) { banner.hidden = false; txt.textContent = "تازه‌سازی صفحه خطا داد (" + loadErr + "). داده‌ی قبلی نشان داده می‌شه."; }
     else if (stale) { banner.hidden = false; txt.textContent = "ربات حدود " + ago(DATA.updated).replace(" پیش", "") + " است که چیزی ننوشته (معمولاً هر نیم ساعت حداقل یک‌بار می‌نویسه). احتمالاً اجرای GitHub متوقف شده؛ از تب Actions → whale-bot می‌شه دید و با Run workflow دوباره روشنش کرد."; }
     else banner.hidden = true;
-    $("updated").textContent = "داده‌ی ربات: " + ago(DATA.updated) + " · نسخه‌ی صفحه ۳۸";
+    $("updated").textContent = "داده‌ی ربات: " + ago(DATA.updated) + " · نسخه‌ی صفحه ۳۹";
   }
   function renderFeed(set, feedId, flt) {
     var all = [];
@@ -724,7 +732,7 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
   var wsel = $("win-h"); wsel.value = String(winH); if (wsel.value !== String(winH)) { wsel.value = "24"; winH = 24; }
   wsel.addEventListener("change", function () { winH = Number(wsel.value) || 24; try { localStorage.setItem("whale-gh-win", String(winH)); } catch (e) {} renderAll(); });
   $("only-open").addEventListener("change", function () { onlyOpen = $("only-open").checked; renderAll(); });
-  var TABS = { feed: $("t-feed"), wallets: $("t-wallets"), traders: $("t-traders"), paper: $("t-paper"), hw: $("t-hw"), scalp: $("t-scalp") }, VIEWS = { feed: $("v-feed"), wallets: $("v-wallets"), traders: $("v-traders"), paper: $("v-paper"), hw: $("v-hw"), scalp: $("v-scalp") };
+  var TABS = { feed: $("t-feed"), wallets: $("t-wallets"), traders: $("t-traders"), post: $("t-post"), paper: $("t-paper"), hw: $("t-hw"), scalp: $("t-scalp") }, VIEWS = { feed: $("v-feed"), wallets: $("v-wallets"), traders: $("v-traders"), post: $("v-post"), paper: $("v-paper"), hw: $("v-hw"), scalp: $("v-scalp") };
   function show(name) { if (!TABS[name]) name = "feed"; Object.keys(TABS).forEach(function (k) { TABS[k].setAttribute("aria-selected", String(k === name)); VIEWS[k].hidden = k !== name; }); }
   Object.keys(TABS).forEach(function (k) { TABS[k].addEventListener("click", function () { show(k); try { location.hash = k; } catch (e) {} }); });
   try { show((location.hash || "").replace("#", "")); window.addEventListener("hashchange", function () { show((location.hash || "").replace("#", "")); }); } catch (e) { show("feed"); }
@@ -1021,6 +1029,30 @@ body { padding-top: max(14px, env(safe-area-inset-top, 0px)); margin: 0; }
       if (REJ.length) { var dt = el("details", "card"); dt.appendChild(el("summary", "", "⛔ ۷ نفر بقیه‌ی ۱۰ تا که حذف شدن")); REJ.forEach(function (r) { dt.appendChild(el("p", "sub", r.addr.slice(0, 6) + "…" + r.addr.slice(-4) + " · باخت " + Math.round(r.lossRate * 100) + "٪ · " + (WHY[r.addr.slice(2, 6)] || "")));}); box.appendChild(dt); }
     }).catch(function () { box.textContent = ""; note.textContent = ""; box.appendChild(el("p", "empty", "فایل تریدرها هنوز ساخته نشده؛ ربات تا چند دقیقه‌ی دیگه می‌سازدش.")); });
   }
+  function loadPost() {
+    var box = $("po-list"), note = $("po-note"); if (!box) return;
+    getJson("postmortem.json?t=" + Date.now()).catch(function () { return getJson(RAW.replace("data.json", "postmortem.json") + "?t=" + Date.now()); }).then(function (P) {
+      box.textContent = "";
+      note.textContent = "تحلیل‌شده: " + P.done + " از " + P.total + " پوزیشن بسته‌شده" + (P.done < P.total ? " (بقیه تا چند ساعت دیگه؛ هر پوزیشن بعد از ۳ ساعت از بسته شدنش بررسی می‌شه)" : " · کامل");
+      var FA = P.tagfa || {};
+      Object.keys(P.wallets).sort(function (a, b) { return P.wallets[b].l - P.wallets[a].l; }).forEach(function (t) {
+        var w = P.wallets[t], c = el("article", "card"), r1 = el("div", "row");
+        r1.appendChild(el("b", "", t + "…")); r1.appendChild(el("span", "pill " + (w.pnl >= 0 ? "good" : "bad"), "خالص " + (w.pnl >= 0 ? "+$" : "-$") + Math.abs(w.pnl).toFixed(1))); c.appendChild(r1);
+        c.appendChild(el("p", "sub", w.n + " پوزیشن · " + w.l + " باخت · " + w.w + " برد"));
+        var keys = Object.keys(w.tags).filter(function (k) { return w.tags[k][0] > 0; }).sort(function (a, b) { return w.tags[b][0] - w.tags[a][0]; });
+        if (!w.l) c.appendChild(el("p", "sub", "باختی ندارد."));
+        keys.forEach(function (k) {
+          var lp = w.l ? Math.round(100 * w.tags[k][0] / w.l) : 0, wp = w.w ? Math.round(100 * w.tags[k][1] / w.w) : 0, sig = w.tags[k][0] >= 3 && lp - wp >= 25 && k !== "whale_exit_loss" && k !== "our_stop_only";
+          c.appendChild(el("p", sig ? "ai" : "sub", (sig ? "⚠ " : "") + (FA[k] || k) + " — در " + lp + "٪ باخت‌ها (" + w.tags[k][0] + " تا) در برابر " + wp + "٪ بردها" + (sig ? " ← الگوی احتمالی" : "")));
+        });
+        var ls = P.rows.filter(function (x) { return x.tag === t && x.pnl < 0 && x.f; }).slice(0, 8);
+        if (ls.length) { var dt = el("details", ""); dt.appendChild(el("summary", "", "باخت‌های اخیر (" + ls.length + ")")); ls.forEach(function (x) { dt.appendChild(el("p", "sub", x.coin + " " + (x.side === "long" ? "لانگ" : "شورت") + " · " + x.pnl.toFixed(1) + "$ · " + (x.tags.length ? x.tags.map(function (k) { return FA[k] || k; }).join(" · ") : "نشونه‌ی مشخصی نداشت"))); }); c.appendChild(dt); }
+        box.appendChild(c);
+      });
+      if (!Object.keys(P.wallets).length) box.appendChild(el("p", "empty", "هنوز تحلیلی آماده نیست."));
+    }).catch(function () { box.textContent = ""; note.textContent = ""; box.appendChild(el("p", "empty", "فایل کالبدشکافی هنوز ساخته نشده؛ ربات تا چند دقیقه‌ی دیگه شروع می‌کنه.")); });
+  }
+  loadPost(); setInterval(loadPost, 900000);
   updateNet(); load(); pullLive(); loadTraders(); setInterval(loadTraders, 600000); setInterval(pullLive, 30000); setInterval(load, 60000); setInterval(function () { if (DATA) renderAll(); }, 30000);
 })();
 </script>

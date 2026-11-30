@@ -2,6 +2,7 @@
 """Whale paper-copy bot. Reads PUBLIC Hyperliquid data only. No keys, no real orders.
 Run every few minutes (GitHub Actions). State lives in state.json, view data in docs/data.json."""
 import ai
+import postmortem
 import json, os, sys, time, urllib.request
 
 API = "https://api.hyperliquid.xyz/info"
@@ -791,6 +792,10 @@ def main():
         refresh_traders(now)
     except Exception as e:
         print("traders failed", e, file=sys.stderr)
+    try:
+        postmortem.run(post, st, ROOT, now)
+    except Exception as e:
+        print("postmortem failed", e, file=sys.stderr)
     if refresh_history(hist, cfg, now):
         with open(HIST_F, "w", encoding="utf-8") as f:
             json.dump(hist, f, ensure_ascii=False)
