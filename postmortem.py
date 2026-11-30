@@ -122,3 +122,75 @@ def run(post, st, root, now):
     json.dump(out, open(tmp, "w"), ensure_ascii=False)
     os.replace(tmp, path)
     return True
+
+
+# ---------------------------------------------------------------- entry-time behaviour filter
+ENTRY_TAGS = ("against_24h", "chased_4h", "btc_against", "late_entry", "weak_conviction")
+_pm_cache = {"mt": 0, "d": None}
+_cand_cache = {}
+
+
+def _load(root):
+    path = os.path.join(root, "docs", OUT_NAME)
+    try:
+        mt = os.path.getmtime(path)
+        if mt != _pm_cache["mt"]:
+            _pm_cache["d"] = json.load(open(path))
+            _pm_cache["mt"] = mt
+    except Exception:
+        pass
+    return _pm_cache["d"]
+
+
+def risky_tags(pmd, wtag, min_loss=3, gap=25):
+    """Tags that, for this wallet, show up much more often in its losses than in its wins (the 'probable pattern' rule of the page)."""
+    w = (pmd or {}).get("wallets", {}).get(wtag)
+    if not w or not w.get("l"):
+        return {}
+    out = {}
+    for t in ENTRY_TAGS:
+        ln, wn = w["tags"].get(t, [0, 0])
+        lp = 100 * ln / w["l"]
+        wp = 100 * wn / w["w"] if w.get("w") else 0
+        if ln >= min_loss and lp - wp >= gap:
+            out[t] = (round(lp), round(wp), ln)
+    return out
+
+
+def _cc(post, coin, now):
+    k = (coin, now // (15 * 60000))
+    if k not in _cand_cache:
+        if len(_cand_cache) > 200:
+            _cand_cache.clear()
+        _cand_cache[k] = _candles(post, coin, now - 26 * H, now)
+    return _cand_cache[k]
+
+
+def gate(post, root, st, w, coin, side, entry_px, whale_px, usd, now):
+    """Return (block, text). Fail-open: any data problem means 'copy as usual'."""
+    try:
+        pmd = _load(root)
+        risky = risky_tags(pmd, w["tag"])
+        if not risky:
+            return False, ""
+        d = 1 if side == "long" else -1
+        cs = _cc(post, coin, now)
+        p4, p24 = _px_at(cs, now - 4 * H), _px_at(cs, now - 24 * H)
+        now_tags = []
+        if "against_24h" in risky and p24 and 100 * d * (entry_px / p24 - 1) < -3: now_tags.append("against_24h")
+        if "chased_4h" in risky and p4 and 100 * d * (entry_px / p4 - 1) > 3: now_tags.append("chased_4h")
+        if "late_entry" in risky and whale_px and 100 * d * (entry_px / whale_px - 1) > 0.15: now_tags.append("late_entry")
+        if "btc_against" in risky and coin != "BTC":
+            bc = _cc(post, "BTC", now)
+            b24 = _px_at(bc, now - 24 * H)
+            if b24 and bc and 100 * d * (bc[-1]["c"] / b24 - 1) < -1.5: now_tags.append("btc_against")
+        if "weak_conviction" in risky:
+            v = [c["whale_usd"] for c in st.get("closed", []) if c["tag"] == w["tag"] and c.get("whale_usd")]
+            med = statistics.median(v) if v else None
+            if med and usd < 0.5 * med: now_tags.append("weak_conviction")
+        if not now_tags:
+            return False, ""
+        parts = [f"{TAG_FA[t]} (در {risky[t][0]}٪ باخت‌های این کیف‌پول دیده شده، در {risky[t][1]}٪ بردها)" for t in now_tags]
+        return True, " + ".join(parts)
+    except Exception:
+        return False, ""

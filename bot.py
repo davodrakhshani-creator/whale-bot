@@ -196,6 +196,12 @@ def open_paper(st, cfg, w, coin, side, avg_px, usd, now, marks, first=None):
     if avail < margin + reserve:
         log(st, now, f"{w['tag']} باز کرد {coin} {side} (~${usd:,.0f}) ولی مارجین آزاد کافی نبود (آزاد {avail:,.0f}$، لازم {margin:,.0f}$" + (f" + ذخیره‌ی تریدرهای جدید {reserve:,.0f}$" if reserve else "") + ")")
         return
+    if S.get("behavior_filter", True):
+        base_px = marks.get(coin) or avg_px
+        blocked, why = postmortem.gate(post, ROOT, st, w, coin, side, base_px, avg_px, usd, now)
+        if blocked:
+            log_once(st, now, f"{w['tag']} باز کرد {coin} {'لانگ' if side == 'long' else 'شورت'} (~${usd:,.0f}) ← کپی نشد، فیلتر رفتار اشتباه: {why}")
+            return
     verdict = None
     try:
         verdict = ai.analyze(post, st, cfg, RISK_HIST.get(w["addr"]), marks, unreal, w, coin, side, avg_px, usd, now)
