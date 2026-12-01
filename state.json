@@ -1,21 +1,6 @@
 {
- "balance": 1420.2109343536938,
+ "balance": 1438.0304405526883,
  "open": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 67.97010285,
-   "whale_px": 68.03002111119035,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796080733118,
-   "whale_usd": 9538.48926,
-   "ai": null
-  },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
    "tag": "c6aa",
@@ -29,38 +14,6 @@
    "lev": 5,
    "opened_at": 1796090866139,
    "whale_usd": 6890.42517,
-   "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AERO|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AERO|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "AERO",
-   "src": "AERO",
-   "side": "short",
-   "entry": 0.40038234925,
-   "whale_px": 0.39893653917128,
-   "margin": 200,
-   "lev": 5,
-   "opened_at": 1796095348450,
-   "whale_usd": 16263.964619999999,
-   "ai": null,
-   "steps": 4,
-   "last_add": 1796097401992
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "MON",
-   "src": "MON",
-   "side": "short",
-   "entry": 0.0089883027,
-   "whale_px": 0.008985355087911479,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796118212590,
-   "whale_usd": 5020.001078,
    "ai": null
   }
  },
@@ -2961,6 +2914,65 @@
    "pnl": 8.265634443408443,
    "closed_at": 1796141611137,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "MON",
+   "src": "MON",
+   "side": "short",
+   "entry": 0.0089883027,
+   "whale_px": 0.008985355087911479,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796118212590,
+   "whale_usd": 5020.001078,
+   "ai": null,
+   "exit": 0.0087246166,
+   "pnl": 7.109146078547188,
+   "closed_at": 1796166284895,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AERO|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "AERO",
+   "src": "AERO",
+   "side": "short",
+   "entry": 0.40038234925,
+   "whale_px": 0.39893653917128,
+   "margin": 200,
+   "lev": 5,
+   "opened_at": 1796095348450,
+   "whale_usd": 16263.964619999999,
+   "ai": null,
+   "steps": 4,
+   "last_add": 1796097401992,
+   "exit": 0.395608647,
+   "pnl": 11.022858884619055,
+   "closed_at": 1796166284895,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 67.97010285,
+   "whale_px": 68.03002111119035,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796080733118,
+   "whale_usd": 9538.48926,
+   "ai": null,
+   "exit": 67.99389205,
+   "pnl": -0.3124987641717095,
+   "closed_at": 1796166284895,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2993,18 +3005,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795851732675,
-   "text": "bd8a باز کرد WLFI شورت (~$2,928) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
-  },
-  {
-   "t": 1795852001657,
-   "text": "bd8a باز کرد WLFI شورت (~$2,168) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
-  },
-  {
-   "t": 1795852105521,
-   "text": "bd8a باز کرد WLFI شورت (~$3,798) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
-  },
   {
    "t": 1795852462294,
    "text": "f382 باز هم به BTC لانگ اضافه کرد ولی به سقف پله‌ها (4) رسیدیم؛ پله‌ی جدید نداریم"
@@ -3792,9 +3792,21 @@
   {
    "t": 1796141611137,
    "text": "کپی مجازی بسته شد (نهنگ بست): a3b7 xyz:SNDK لانگ سود/زیان +8.27$"
+  },
+  {
+   "t": 1796166284895,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa MON شورت سود/زیان +7.11$"
+  },
+  {
+   "t": 1796166284895,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa AERO شورت سود/زیان +11.02$"
+  },
+  {
+   "t": 1796166284895,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa HYPE شورت سود/زیان -0.31$"
   }
  ],
- "data_ts": 1796165738859,
+ "data_ts": 1796166284895,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3895,7 +3907,10 @@
   "DbM02yU7TKmh",
   "ccyyAT4DgUcx",
   "3jwEArKEjwQc",
-  "1VoxM0Cvx3Fg"
+  "1VoxM0Cvx3Fg",
+  "yek7t22p98hq",
+  "K33tj2vK8Fk1",
+  "OJX33GTa97gM"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
