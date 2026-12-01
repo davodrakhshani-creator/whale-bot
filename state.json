@@ -1,5 +1,5 @@
 {
- "balance": 1409.901130427807,
+ "balance": 1411.9452999102853,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
@@ -47,23 +47,6 @@
    "ai": null,
    "steps": 4,
    "last_add": 1796097401992
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|GRAM|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|GRAM|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "GRAM",
-   "src": "GRAM",
-   "side": "short",
-   "entry": 1.0020976138333333,
-   "whale_px": 1.0010827882352942,
-   "margin": 150,
-   "lev": 5,
-   "opened_at": 1796117958407,
-   "whale_usd": 17944.010710000002,
-   "ai": null,
-   "steps": 3,
-   "last_add": 1796123769981
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|MON|short",
@@ -2953,6 +2936,27 @@
    "pnl": 6.12479490608628,
    "closed_at": 1796106924802,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|GRAM|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "GRAM",
+   "src": "GRAM",
+   "side": "short",
+   "entry": 1.0020976138333333,
+   "whale_px": 1.0010827882352942,
+   "margin": 150,
+   "lev": 5,
+   "opened_at": 1796117958407,
+   "whale_usd": 17944.010710000002,
+   "ai": null,
+   "steps": 3,
+   "last_add": 1796123769981,
+   "exit": 0.9984644494999999,
+   "pnl": 2.044169482478413,
+   "closed_at": 1796140350694,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2979,10 +2983,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795851334870,
-   "text": "bd8a باز کرد WLFI شورت (~$3,205) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
-  },
   {
    "t": 1795851541983,
    "text": "bd8a باز کرد WLFI شورت (~$2,204) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
@@ -3778,9 +3778,13 @@
   {
    "t": 1796138270214,
    "text": "کپی مجازی باز شد: a3b7 xyz:SNDK لانگ ورود 86.2819 (حجم نهنگ ~$10,779)"
+  },
+  {
+   "t": 1796140350694,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa GRAM شورت سود/زیان +2.04$"
   }
  ],
- "data_ts": 1796139090388,
+ "data_ts": 1796140350694,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3880,7 +3884,8 @@
   "kkxCqKysJhqp",
   "DbM02yU7TKmh",
   "ccyyAT4DgUcx",
-  "3jwEArKEjwQc"
+  "3jwEArKEjwQc",
+  "1VoxM0Cvx3Fg"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
