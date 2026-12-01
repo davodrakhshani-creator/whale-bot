@@ -1,5 +1,5 @@
 {
- "balance": 1465.2167486710202,
+ "balance": 1450.1149763279325,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
@@ -17,21 +17,6 @@
    "ai": null,
    "steps": 4,
    "last_add": 1796091090753
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "VVV",
-   "src": "VVV",
-   "side": "short",
-   "entry": 23.8668378,
-   "whale_px": 23.876427293339045,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796080580615,
-   "whale_usd": 7792.788339999999,
-   "ai": null
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
@@ -2869,6 +2854,25 @@
    "pnl": 34.25297269550134,
    "closed_at": 1796080311359,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "VVV",
+   "src": "VVV",
+   "side": "short",
+   "entry": 23.8668378,
+   "whale_px": 23.876427293339045,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796080580615,
+   "whale_usd": 7792.788339999999,
+   "ai": null,
+   "exit": 25.28708385,
+   "pnl": -15.101772343087688,
+   "closed_at": 1796092956339,
+   "reason": "stop"
   }
  ],
  "pending": {
@@ -2913,10 +2917,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795820466781,
-   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa ARB شورت سود/زیان +7.65$"
-  },
   {
    "t": 1795820466781,
    "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa PONS شورت سود/زیان +12.20$"
@@ -3712,9 +3712,13 @@
   {
    "t": 1796091432023,
    "text": "c6aa باز هم به NEAR شورت اضافه کرد ولی به سقف پله‌ها (4) رسیدیم؛ پله‌ی جدید نداریم"
+  },
+  {
+   "t": 1796092956339,
+   "text": "کپی مجازی بسته شد (استاپ): c6aa VVV شورت سود/زیان -15.10$"
   }
  ],
- "data_ts": 1796092670427,
+ "data_ts": 1796092956339,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3722,7 +3726,8 @@
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SILVER|short": 1795744765496,
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SPCX|short": 1795750018791,
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SKHX|short": 1795767340979,
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PONS|short": 1795977854752
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PONS|short": 1795977854752,
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short": 1796092956339
  },
  "relay_done": [
   "C723A688wiCA",
