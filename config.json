@@ -131,6 +131,7 @@
         "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short"
       ]
     },
-    "behavior_filter": true
+    "behavior_filter": true,
+    "add_only_in_profit": true
   }
 }

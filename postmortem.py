@@ -5,9 +5,11 @@ import json, os, time, statistics
 H = 3600 * 1000
 OUT_NAME = "postmortem.json"
 PER_RUN = 20
+VER = 2          # bump to force re-analysis of old rows
+AGAINST = -5.0   # % move against our direction over the prior 24h that counts as "against the trend"
 
 TAG_FA = {
-    "against_24h": "خلاف روند ۲۴ساعته‌ی کوین وارد شده (چاقو در حال افتادن)",
+    "against_24h": "بعد از حرکت ≥۵٪ خلاف جهت معامله در ۲۴ ساعت اخیر وارد شده (مثلاً شورت بعد از ریزش بزرگ = شورتِ ته)",
     "chased_4h": "بعد از حرکت بزرگِ ۴ساعت اخیر وارد شده (دنبال حرکت دویده)",
     "btc_against": "بیت‌کوین ۲۴ساعت اخیر خلاف جهت معامله می‌رفت",
     "late_entry": "ورود ما از قیمت نهنگ بدتر بود (تأخیر/لغزش)",
@@ -68,7 +70,7 @@ def analyze(post, c, med_usd, btc_cache, now):
     else:
         f["btc24"] = None
     tags = []
-    if f["pre24"] is not None and f["pre24"] < -3: tags.append("against_24h")
+    if f["pre24"] is not None and f["pre24"] < AGAINST: tags.append("against_24h")
     if f["pre4"] is not None and f["pre4"] > 3: tags.append("chased_4h")
     if f["btc24"] is not None and f["btc24"] < -1.5: tags.append("btc_against")
     if f["slip"] > 0.15: tags.append("late_entry")
@@ -97,6 +99,8 @@ def run(post, st, root, now):
         r = rows.get(i)
         if r is None:
             return True
+        if r.get("v", 1) < VER:
+            return True
         if r.get("pend") and now >= int(c["closed_at"]) + 3 * H:   # fill in the 'what happened after exit' part
             return True
         if r.get("err") and r.get("tries", 1) < 4 and now - r.get("at", 0) > 20 * 60000:
@@ -107,7 +111,7 @@ def run(post, st, root, now):
     for c in todo[:PER_RUN]:
         i = f"{c['key']}|{c['opened_at']}|{c['closed_at']}"
         prev = rows.get(i, {})
-        base = {"id": i, "tag": c["tag"], "coin": c["coin"], "side": c["side"], "pnl": round(c["pnl"], 2), "reason": c["reason"], "opened_at": c["opened_at"], "closed_at": c["closed_at"], "at": now}
+        base = {"id": i, "tag": c["tag"], "coin": c["coin"], "side": c["side"], "pnl": round(c["pnl"], 2), "reason": c["reason"], "opened_at": c["opened_at"], "closed_at": c["closed_at"], "at": now, "v": VER}
         try:
             f, tags, pend = analyze(post, c, meds.get(c["tag"]), btc, now)
             base.update({"f": f, "tags": tags, "pend": pend})
@@ -188,7 +192,7 @@ def gate(post, root, st, w, coin, side, entry_px, whale_px, usd, now):
         cs = _cc(post, coin, now)
         p4, p24 = _px_at(cs, now - 4 * H), _px_at(cs, now - 24 * H)
         now_tags = []
-        if "against_24h" in risky and p24 and 100 * d * (entry_px / p24 - 1) < -3: now_tags.append("against_24h")
+        if "against_24h" in risky and p24 and 100 * d * (entry_px / p24 - 1) < AGAINST: now_tags.append("against_24h")
         if "chased_4h" in risky and p4 and 100 * d * (entry_px / p4 - 1) > 3: now_tags.append("chased_4h")
         if "late_entry" in risky and whale_px and 100 * d * (entry_px / whale_px - 1) > 0.15: now_tags.append("late_entry")
         if "btc_against" in risky and coin != "BTC":

@@ -158,6 +158,10 @@ def open_paper(st, cfg, w, coin, side, avg_px, usd, now, marks, first=None):
         if first is not None and first - pos.get("last_add", pos["opened_at"]) < ADD_GAP:
             return  # trailing fragments of the order we already copied, not a new add
         steps = pos.get("steps", 1)
+        mk = marks.get(pos["coin"]) or pos["entry"]
+        if S.get("add_only_in_profit", True) and unreal(pos, mk) < 0:
+            log_once(st, now, f"{w['tag']} به {coin} {'لانگ' if side == 'long' else 'شورت'} اضافه کرد (~${usd:,.0f}) ولی پوزیشن ما الان در ضرره؛ اضافه‌کردن روی ضرر (میانگین‌گیری) نمی‌کنیم، فقط روی پوزیشن سودده پله می‌گیریم")
+            return
         if steps > S.get("max_adds", 3):
             log_once(st, now, f"{w['tag']} باز هم به {coin} {'لانگ' if side == 'long' else 'شورت'} اضافه کرد ولی به سقف پله‌ها ({steps}) رسیدیم؛ پله‌ی جدید نداریم")
             return
