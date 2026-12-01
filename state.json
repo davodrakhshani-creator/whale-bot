@@ -1,23 +1,6 @@
 {
- "balance": 1389.2548558742578,
+ "balance": 1403.7763355217207,
  "open": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "ENA",
-   "src": "ENA",
-   "side": "short",
-   "entry": 0.10785513375000001,
-   "whale_px": 0.10417207226308484,
-   "margin": 200,
-   "lev": 5,
-   "opened_at": 1796080698617,
-   "whale_usd": 36832.42727,
-   "ai": null,
-   "steps": 4,
-   "last_add": 1796097813645
-  },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
    "tag": "c6aa",
@@ -2898,6 +2881,27 @@
    "pnl": -60.86012045367465,
    "closed_at": 1796097404483,
    "reason": "stop"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "ENA",
+   "src": "ENA",
+   "side": "short",
+   "entry": 0.10785513375000001,
+   "whale_px": 0.10417207226308484,
+   "margin": 200,
+   "lev": 5,
+   "opened_at": 1796080698617,
+   "whale_usd": 36832.42727,
+   "ai": null,
+   "steps": 4,
+   "last_add": 1796097813645,
+   "exit": 0.106191848,
+   "pnl": 14.521479647462835,
+   "closed_at": 1796106836533,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -2924,10 +2928,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795848279299,
-   "text": "کپی مجازی باز شد: f382 BTC لانگ ورود 59866.5 (حجم نهنگ ~$249,895)"
-  },
   {
    "t": 1795848833214,
    "text": "پله‌ی جدید: f382 به BTC لانگ اضافه کرد (~$249,847) ← ما هم 50$ اضافه کردیم؛ پله 2، مارجین کل 100$، میانگین ورود 59784.9"
@@ -3723,9 +3723,13 @@
   {
    "t": 1796097876694,
    "text": "c6aa باز کرد NEAR شورت (~$9,542) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
+  },
+  {
+   "t": 1796106836533,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa ENA شورت سود/زیان +14.52$"
   }
  ],
- "data_ts": 1796104825356,
+ "data_ts": 1796106836533,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3821,7 +3825,9 @@
   "2eNWoFXVcgcO",
   "Xv28O6z1cKMi",
   "9b6LCZuVnXon",
-  "pD6VzWbv4a9C"
+  "pD6VzWbv4a9C",
+  "kkxCqKysJhqp",
+  "DbM02yU7TKmh"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
