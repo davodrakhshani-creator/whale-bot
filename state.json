@@ -1,5 +1,5 @@
 {
- "balance": 1438.0304405526883,
+ "balance": 1450.1055344505128,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
@@ -30,23 +30,6 @@
    "opened_at": 1796170305121,
    "whale_usd": 13280.090127999998,
    "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 67.587967525,
-   "whale_px": 68.01447632471007,
-   "margin": 200,
-   "lev": 5,
-   "opened_at": 1796170366129,
-   "whale_usd": 40543.953219999996,
-   "ai": null,
-   "steps": 4,
-   "last_add": 1796189505879
   }
  },
  "closed": [
@@ -3005,6 +2988,27 @@
    "pnl": -0.3124987641717095,
    "closed_at": 1796166284895,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 67.587967525,
+   "whale_px": 68.01447632471007,
+   "margin": 200,
+   "lev": 5,
+   "opened_at": 1796170366129,
+   "whale_usd": 40543.953219999996,
+   "ai": null,
+   "steps": 4,
+   "last_add": 1796189505879,
+   "exit": 66.7110073,
+   "pnl": 12.075093897824539,
+   "closed_at": 1796194683281,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -3031,10 +3035,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795855430515,
-   "text": "bd8a باز کرد WLFI شورت (~$2,778) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
-  },
   {
    "t": 1795860565106,
    "text": "کپی مجازی بسته شد (نهنگ بست): f382 BTC لانگ سود/زیان -6.68$"
@@ -3830,9 +3830,13 @@
   {
    "t": 1796189505879,
    "text": "پله‌ی جدید: c6aa به HYPE شورت اضافه کرد (~$5,460) ← ما هم 50$ اضافه کردیم؛ پله 4، مارجین کل 200$، میانگین ورود 67.588"
+  },
+  {
+   "t": 1796194683281,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa HYPE شورت سود/زیان +12.08$"
   }
  ],
- "data_ts": 1796193260294,
+ "data_ts": 1796194683281,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3939,7 +3943,8 @@
   "OJX33GTa97gM",
   "v3toRhZtC52E",
   "hlj5oF8TNDUT",
-  "bCh6Pyo2vtSy"
+  "bCh6Pyo2vtSy",
+  "NvuovUo0Pndk"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
