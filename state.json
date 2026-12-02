@@ -1,21 +1,6 @@
 {
- "balance": 1464.8690312371882,
+ "balance": 1465.500311275142,
  "open": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "ONDO",
-   "src": "ONDO",
-   "side": "short",
-   "entry": 0.279566105,
-   "whale_px": 0.27956445693187815,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796090866139,
-   "whale_usd": 6890.42517,
-   "ai": null
-  },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRUMP|long": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRUMP|long",
    "tag": "c6aa",
@@ -3087,6 +3072,25 @@
    "pnl": 10.88457114243118,
    "closed_at": 1796252777059,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "ONDO",
+   "src": "ONDO",
+   "side": "short",
+   "entry": 0.279566105,
+   "whale_px": 0.27956445693187815,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796090866139,
+   "whale_usd": 6890.42517,
+   "ai": null,
+   "exit": 0.2786085575,
+   "pnl": 0.6312800379538043,
+   "closed_at": 1796252912147,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -3113,10 +3117,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795922211956,
-   "text": "پله‌ی جدید: c6aa به CRV شورت اضافه کرد (~$9,528) ← ما هم 50$ اضافه کردیم؛ پله 3، مارجین کل 150$، میانگین ورود 0.171642"
-  },
   {
    "t": 1795926492483,
    "text": "کپی مجازی بسته شد (نهنگ بست): c6aa ONDO شورت سود/زیان +18.36$"
@@ -3912,9 +3912,13 @@
   {
    "t": 1796252777059,
    "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa BTC شورت سود/زیان +10.88$"
+  },
+  {
+   "t": 1796252912147,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa ONDO شورت سود/زیان +0.63$"
   }
  ],
- "data_ts": 1796252777059,
+ "data_ts": 1796252912147,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -4024,7 +4028,10 @@
   "bCh6Pyo2vtSy",
   "NvuovUo0Pndk",
   "oA4GB5SeNaA0",
-  "KAS8d6j1N9Ji"
+  "KAS8d6j1N9Ji",
+  "SePLqbFjdKzm",
+  "9evb5fuf8Sc6",
+  "5NNAXNdIPEKD"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
