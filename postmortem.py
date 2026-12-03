@@ -5,7 +5,7 @@ import json, os, time, statistics
 H = 3600 * 1000
 OUT_NAME = "postmortem.json"
 PER_RUN = 20
-VER = 3          # bump to force re-analysis of old rows
+VER = 4          # bump to force re-analysis of old rows
 LATE_RUN = 7.0   # % the coin already moved in OUR direction over the prior 24h (late entry into an extended move)
 AGAINST = -5.0   # % move against our direction over the prior 24h that counts as "against the trend"
 
@@ -58,6 +58,20 @@ def analyze(post, c, med_usd, btc_cache, now):
     pend = now < cl + 3 * H
     after = None if pend else _px_at(cs, cl + 3 * H)
     f["post3"] = round(100 * d * (after / ex - 1), 2) if after else None
+    # what-if: move the stop to break-even once the price has gone `trig`% in our favour (candle order matters)
+    notional = float(c.get("margin", 50)) * float(c.get("lev", 5))
+    be = {}
+    for trig in (2.0, 2.5, 3.0, 4.0):
+        armed, res = False, c["pnl"]
+        for x in hold:
+            if armed:
+                if (d == 1 and x["l"] <= e) or (d == -1 and x["h"] >= e):
+                    res = -0.0012 * notional
+                    break
+            elif (d == 1 and x["h"] >= e * (1 + trig / 100)) or (d == -1 and x["l"] <= e * (1 - trig / 100)):
+                armed = True
+        be[str(trig)] = round(res, 2)
+    f["be"] = be
     wp = float(c.get("whale_px") or e)
     f["slip"] = round(100 * d * (e / wp - 1), 3)
     if c["coin"] != "BTC":
@@ -135,7 +149,13 @@ def run(post, st, root, now):
         for t in r["tags"]:
             x = w["tags"].setdefault(t, [0, 0])
             x[0 if loss else 1] += 1
-    out = {"updated": now, "done": len(ok), "total": len(closed), "tagfa": TAG_FA, "wallets": wallets, "rows": rl[:400]}
+    be_tot = {}
+    for r in ok:
+        for k, v in ((r["f"].get("be")) or {}).items():
+            b = be_tot.setdefault(k, {"pnl": 0.0, "n": 0})
+            b["pnl"] = round(b["pnl"] + v, 2); b["n"] += 1
+    be_tot["orig"] = {"pnl": round(sum(r["pnl"] for r in ok if r["f"].get("be")), 2), "n": sum(1 for r in ok if r["f"].get("be"))}
+    out = {"updated": now, "be": be_tot, "done": len(ok), "total": len(closed), "tagfa": TAG_FA, "wallets": wallets, "rows": rl[:400]}
     tmp = path + ".tmp"
     json.dump(out, open(tmp, "w"), ensure_ascii=False)
     os.replace(tmp, path)
