@@ -1,5 +1,5 @@
 {
- "balance": 1424.5898742384315,
+ "balance": 1427.6368913866888,
  "open": {
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long": {
    "key": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long",
@@ -62,21 +62,6 @@
    "ai": null,
    "steps": 2,
    "last_add": 1796309555476
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|XRP|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|XRP|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "XRP",
-   "src": "XRP",
-   "side": "short",
-   "entry": 0.8802158560000001,
-   "whale_px": 0.8808923044241249,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796309900611,
-   "whale_usd": 9537.42098,
-   "ai": null
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
@@ -3512,6 +3497,25 @@
    "pnl": 2.685746609550159,
    "closed_at": 1796317564555,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|XRP|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "XRP",
+   "src": "XRP",
+   "side": "short",
+   "entry": 0.8802158560000001,
+   "whale_px": 0.8808923044241249,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796309900611,
+   "whale_usd": 9537.42098,
+   "ai": null,
+   "exit": 0.8686955304999999,
+   "pnl": 3.047017148257367,
+   "closed_at": 1796319328007,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -3538,10 +3542,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796317564555
  },
  "events": [
-  {
-   "t": 1796123260374,
-   "text": "c6aa باز کرد UNI شورت (~$9,531) ← کپی نشد، فیلتر رفتار اشتباه: خلاف روند ۲۴ساعته‌ی کوین وارد شده (چاقو در حال افتادن) (در 75٪ باخت‌های این کیف‌پول دیده شده، در 30٪ بردها)"
-  },
   {
    "t": 1796123769981,
    "text": "پله‌ی جدید: c6aa به GRAM شورت اضافه کرد (~$5,820) ← ما هم 50$ اضافه کردیم؛ پله 3، مارجین کل 150$، میانگین ورود 1.0021"
@@ -4337,9 +4337,13 @@
   {
    "t": 1796318813371,
    "text": "کپی مجازی باز شد: 1363 BTC لانگ ورود 53656.6 (حجم نهنگ ~$13,404)"
+  },
+  {
+   "t": 1796319328007,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa XRP شورت سود/زیان +3.05$"
   }
  ],
- "data_ts": 1796319090044,
+ "data_ts": 1796319328007,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -4462,7 +4466,9 @@
   "lZwdkH1v8y2o",
   "A7iGB2z6NAA3",
   "0JesTe2ZScz2",
-  "PokDZ3RfIXeV"
+  "PokDZ3RfIXeV",
+  "FOB7jIuh1P9m",
+  "OpKS8lYbyzr3"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
