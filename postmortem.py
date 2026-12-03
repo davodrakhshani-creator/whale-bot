@@ -5,11 +5,13 @@ import json, os, time, statistics
 H = 3600 * 1000
 OUT_NAME = "postmortem.json"
 PER_RUN = 20
-VER = 2          # bump to force re-analysis of old rows
+VER = 3          # bump to force re-analysis of old rows
+LATE_RUN = 7.0   # % the coin already moved in OUR direction over the prior 24h (late entry into an extended move)
 AGAINST = -5.0   # % move against our direction over the prior 24h that counts as "against the trend"
 
 TAG_FA = {
     "against_24h": "بعد از حرکت ≥۵٪ خلاف جهت معامله در ۲۴ ساعت اخیر وارد شده (مثلاً شورت بعد از ریزش بزرگ = شورتِ ته)",
+    "late_in_run": "دیر وارد شده: کوین در ۲۴ ساعت اخیر از قبل ≥۷٪ در جهت معامله رفته بود (ته حرکت)",
     "chased_4h": "بعد از حرکت بزرگِ ۴ساعت اخیر وارد شده (دنبال حرکت دویده)",
     "btc_against": "بیت‌کوین ۲۴ساعت اخیر خلاف جهت معامله می‌رفت",
     "late_entry": "ورود ما از قیمت نهنگ بدتر بود (تأخیر/لغزش)",
@@ -72,6 +74,7 @@ def analyze(post, c, med_usd, btc_cache, now):
     tags = []
     if f["pre24"] is not None and f["pre24"] < AGAINST: tags.append("against_24h")
     if f["pre4"] is not None and f["pre4"] > 3: tags.append("chased_4h")
+    if f["pre24"] is not None and f["pre24"] >= LATE_RUN: tags.append("late_in_run")
     if f["btc24"] is not None and f["btc24"] < -1.5: tags.append("btc_against")
     if f["slip"] > 0.15: tags.append("late_entry")
     if f.get("mfe", 0) >= 2.5: tags.append("gave_back")
@@ -140,7 +143,7 @@ def run(post, st, root, now):
 
 
 # ---------------------------------------------------------------- entry-time behaviour filter
-ENTRY_TAGS = ("against_24h", "chased_4h", "btc_against", "late_entry", "weak_conviction")
+ENTRY_TAGS = ("against_24h", "late_in_run", "chased_4h", "btc_against", "late_entry", "weak_conviction")
 _pm_cache = {"mt": 0, "d": None}
 _cand_cache = {}
 
@@ -193,6 +196,7 @@ def gate(post, root, st, w, coin, side, entry_px, whale_px, usd, now):
         p4, p24 = _px_at(cs, now - 4 * H), _px_at(cs, now - 24 * H)
         now_tags = []
         if "against_24h" in risky and p24 and 100 * d * (entry_px / p24 - 1) < AGAINST: now_tags.append("against_24h")
+        if "late_in_run" in risky and p24 and 100 * d * (entry_px / p24 - 1) >= LATE_RUN: now_tags.append("late_in_run")
         if "chased_4h" in risky and p4 and 100 * d * (entry_px / p4 - 1) > 3: now_tags.append("chased_4h")
         if "late_entry" in risky and whale_px and 100 * d * (entry_px / whale_px - 1) > 0.15: now_tags.append("late_entry")
         if "btc_against" in risky and coin != "BTC":
