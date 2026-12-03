@@ -1,22 +1,6 @@
 {
- "balance": 1465.500311275142,
- "open": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRUMP|long": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRUMP|long",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "TRUMP",
-   "src": "TRUMP",
-   "side": "long",
-   "entry": 0.817015031,
-   "whale_px": 0.8152696343589616,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796170305121,
-   "whale_usd": 13280.090127999998,
-   "ai": null
-  }
- },
+ "balance": 1450.0138900932836,
+ "open": {},
  "closed": [
   {
    "key": "0xf382f419448b471da26225c4f849bb240be5578c|BTC|short",
@@ -3091,6 +3075,25 @@
    "pnl": 0.6312800379538043,
    "closed_at": 1796252912147,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRUMP|long",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "TRUMP",
+   "src": "TRUMP",
+   "side": "long",
+   "entry": 0.817015031,
+   "whale_px": 0.8152696343589616,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796170305121,
+   "whale_usd": 13280.090127999998,
+   "ai": null,
+   "exit": 0.767139789,
+   "pnl": -15.48642118185826,
+   "closed_at": 1796256706659,
+   "reason": "stop"
   }
  ],
  "pending": {
@@ -3117,10 +3120,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796053033140
  },
  "events": [
-  {
-   "t": 1795926492483,
-   "text": "کپی مجازی بسته شد (نهنگ بست): c6aa ONDO شورت سود/زیان +18.36$"
-  },
   {
    "t": 1795931951646,
    "text": "c6aa باز کرد LINK شورت (~$19,057) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
@@ -3916,9 +3915,13 @@
   {
    "t": 1796252912147,
    "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa ONDO شورت سود/زیان +0.63$"
+  },
+  {
+   "t": 1796256706659,
+   "text": "کپی مجازی بسته شد (استاپ): c6aa TRUMP لانگ سود/زیان -15.49$"
   }
  ],
- "data_ts": 1796254588241,
+ "data_ts": 1796256706659,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -3928,7 +3931,8 @@
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:SKHX|short": 1795767340979,
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PONS|short": 1795977854752,
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|VVV|short": 1796092956339,
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": 1796097404483
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": 1796097404483,
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRUMP|long": 1796256706659
  },
  "relay_done": [
   "C723A688wiCA",
