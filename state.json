@@ -1,23 +1,6 @@
 {
- "balance": 1454.183019007344,
+ "balance": 1470.654678025729,
  "open": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AAVE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AAVE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "AAVE",
-   "src": "AAVE",
-   "side": "short",
-   "entry": 92.55972375000002,
-   "whale_px": 95.66048133149394,
-   "margin": 200,
-   "lev": 5,
-   "opened_at": 1796268321650,
-   "whale_usd": 55384.45887,
-   "ai": null,
-   "steps": 4,
-   "last_add": 1796284661726
-  },
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long": {
    "key": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long",
    "tag": "f329",
@@ -32,23 +15,6 @@
    "opened_at": 1796278931911,
    "whale_usd": 29133.347959999996,
    "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "kPEPE",
-   "src": "kPEPE",
-   "side": "short",
-   "entry": 0.0033035086500000006,
-   "whale_px": 0.003336489595666425,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1796280094934,
-   "whale_usd": 39522.79504,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1796282172826
   }
  },
  "closed": [
@@ -3220,6 +3186,48 @@
    "pnl": 1.1753471271213218,
    "closed_at": 1796278896427,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AAVE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "AAVE",
+   "src": "AAVE",
+   "side": "short",
+   "entry": 92.55972375000002,
+   "whale_px": 95.66048133149394,
+   "margin": 200,
+   "lev": 5,
+   "opened_at": 1796268321650,
+   "whale_usd": 55384.45887,
+   "ai": null,
+   "steps": 4,
+   "last_add": 1796284661726,
+   "exit": 91.44992675,
+   "pnl": 11.09006387483967,
+   "closed_at": 1796285066470,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|kPEPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "kPEPE",
+   "src": "kPEPE",
+   "side": "short",
+   "entry": 0.0033035086500000006,
+   "whale_px": 0.003336489595666425,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1796280094934,
+   "whale_usd": 39522.79504,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1796282172826,
+   "exit": 0.0032649792,
+   "pnl": 5.381595143545426,
+   "closed_at": 1796285066470,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -3237,7 +3245,7 @@
   "0x541e077ac38c56d7bf590924d249c60b0c80071d": 1795940756395,
   "0x850ff4a5ea18d06b431ac984173395b6d00a435c": 1795371179100,
   "0x34f09a89bdfbefb509b3e1c80891a750a22a1119": 1795371179100,
-  "0x7256bdc5b2dce2600f79b1fd1469e80357936e98": 1795413632500,
+  "0x7256bdc5b2dce2600f79b1fd1469e80357936e98": 1796285070854,
   "0xbd8a4f1170abd4fcb3422d60ea1d005eb2bddcf1": 1796049995776,
   "0xa70ac79d24b8ea7dc8899d6c2df26488130b4be9": 1795658463052,
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37": 1795658730037,
@@ -3246,14 +3254,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796278931911
  },
  "events": [
-  {
-   "t": 1795968333204,
-   "text": "کپی مجازی باز شد: c6aa VVV شورت ورود 26.0987 (حجم نهنگ ~$2,604)"
-  },
-  {
-   "t": 1795971909684,
-   "text": "کپی مجازی باز شد: c6aa PONS شورت ورود 0.109312 (حجم نهنگ ~$3,494)"
-  },
   {
    "t": 1795974945471,
    "text": "کپی مجازی باز شد: f382 BTC لانگ ورود 60080.5 (حجم نهنگ ~$3,999,272)"
@@ -4045,9 +4045,17 @@
   {
    "t": 1796284661726,
    "text": "پله‌ی جدید: c6aa به AAVE شورت اضافه کرد (~$7,554) ← ما هم 50$ اضافه کردیم؛ پله 4، مارجین کل 200$، میانگین ورود 92.5597"
+  },
+  {
+   "t": 1796285066470,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa AAVE شورت سود/زیان +11.09$"
+  },
+  {
+   "t": 1796285066470,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa kPEPE شورت سود/زیان +5.38$"
   }
  ],
- "data_ts": 1796284776426,
+ "data_ts": 1796285066470,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -4160,7 +4168,12 @@
   "KAS8d6j1N9Ji",
   "SePLqbFjdKzm",
   "9evb5fuf8Sc6",
-  "5NNAXNdIPEKD"
+  "5NNAXNdIPEKD",
+  "6wyaV74wzn03",
+  "CpOxsXYsrBxb",
+  "SHzMRlKdrdLg",
+  "lZwdkH1v8y2o",
+  "A7iGB2z6NAA3"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
