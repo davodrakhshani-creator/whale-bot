@@ -1,5 +1,5 @@
 {
- "balance": 1474.390517084056,
+ "balance": 1477.7405346268372,
  "open": {
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long": {
    "key": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9|xyz:GOOGL|long",
@@ -32,21 +32,6 @@
    "ai": null,
    "steps": 2,
    "last_add": 1796299494070
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "ONDO",
-   "src": "ONDO",
-   "side": "short",
-   "entry": 0.258462438,
-   "whale_px": 0.2587478320689212,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796296225504,
-   "whale_usd": 12073.691340000001,
-   "ai": null
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LINK|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LINK|short",
@@ -3309,6 +3294,25 @@
    "pnl": 3.7358390583269028,
    "closed_at": 1796292148673,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "ONDO",
+   "src": "ONDO",
+   "side": "short",
+   "entry": 0.258462438,
+   "whale_px": 0.2587478320689212,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796296225504,
+   "whale_usd": 12073.691340000001,
+   "ai": null,
+   "exit": 0.25476640700000003,
+   "pnl": 3.3500175427811953,
+   "closed_at": 1796300572863,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -3347,10 +3351,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796278931911
  },
  "events": [
-  {
-   "t": 1795995023557,
-   "text": "کپی مجازی بسته شد (نهنگ بست): a3b7 HYPE لانگ سود/زیان +1.01$"
-  },
   {
    "t": 1795995053456,
    "text": "کپی مجازی باز شد: a3b7 HYPE شورت ورود 64.2102 (حجم نهنگ ~$29,873)"
@@ -4146,9 +4146,13 @@
   {
    "t": 1796299945609,
    "text": "c6aa باز کرد STRK شورت (~$2,131) ← کپی نشد، فیلتر رفتار اشتباه: بعد از حرکت ≥۵٪ خلاف جهت معامله در ۲۴ ساعت اخیر وارد شده (مثلاً شورت بعد از ریزش بزرگ = شورتِ ته) (در 67٪ باخت‌های این کیف‌پول دیده شده، در 13٪ بردها)"
+  },
+  {
+   "t": 1796300572863,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa ONDO شورت سود/زیان +3.35$"
   }
  ],
- "data_ts": 1796300483246,
+ "data_ts": 1796300572863,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -4266,7 +4270,9 @@
   "CpOxsXYsrBxb",
   "SHzMRlKdrdLg",
   "lZwdkH1v8y2o",
-  "A7iGB2z6NAA3"
+  "A7iGB2z6NAA3",
+  "0JesTe2ZScz2",
+  "PokDZ3RfIXeV"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
