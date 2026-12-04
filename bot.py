@@ -162,7 +162,12 @@ def open_paper(st, cfg, w, coin, side, avg_px, usd, now, marks, first=None):
         if S.get("add_only_in_profit", True) and unreal(pos, mk) < 0:
             log_once(st, now, f"{w['tag']} به {coin} {'لانگ' if side == 'long' else 'شورت'} اضافه کرد (~${usd:,.0f}) ولی پوزیشن ما الان در ضرره؛ اضافه‌کردن روی ضرر (میانگین‌گیری) نمی‌کنیم، فقط روی پوزیشن سودده پله می‌گیریم")
             return
-        if steps > S.get("max_adds", 3):
+        gp = S.get("guard_btc_pct", 8.0)
+        bm = postmortem.btc_move(post, side, now) if gp else None
+        if bm is not None and bm >= gp:
+            log_once(st, now, f"{w['tag']} به {coin} {'لانگ' if side == 'long' else 'شورت'} اضافه کرد ولی بیت‌کوین در ۲۴ ساعت گذشته {bm:.1f}٪ در همین جهت رفته (بازار تند)؛ نگهبان بازار پله‌ی جدید نمی‌دهد")
+            return
+        if steps > S.get("max_adds", 1):
             log_once(st, now, f"{w['tag']} باز هم به {coin} {'لانگ' if side == 'long' else 'شورت'} اضافه کرد ولی به سقف پله‌ها ({steps}) رسیدیم؛ پله‌ی جدید نداریم")
             return
         add_m = S["margin"] if not is_gold(coin) else S.get("gold_margin", 100)
@@ -195,6 +200,11 @@ def open_paper(st, cfg, w, coin, side, avg_px, usd, now, marks, first=None):
     if S.get("wallet_cap") and used_w + margin > S["wallet_cap"] * eq:
         log_once(st, now, f"{w['tag']} باز کرد {coin} {side} (~${usd:,.0f}) ولی سقف {S['wallet_cap']:.0%} مارجین برای هر نهنگ پر بود (الان {used_w:,.0f}$ از {eq:,.0f}$)")
         return
+    gp = S.get("guard_btc_pct", 8.0)
+    bm = postmortem.btc_move(post, side, now) if gp else None
+    if bm is not None and bm >= gp and not is_gold(coin):
+        margin = margin * S.get("guard_margin_mult", 0.5)
+        log_once(st, now, f"نگهبان بازار: بیت‌کوین ۲۴ ساعت گذشته {bm:.1f}٪ در جهت {w['tag']} {coin} رفته (ورود دیر بعد از حرکت تند) ← مارجین نصف ({margin:,.0f}$)")
     avail = free_margin(st, marks)
     reserve = 0 if w.get("group") == "تریدر جدید" else S.get("new_trader_reserve", 150)  # keep margin free so the new traders' positions can always be copied
     if avail < margin + reserve:

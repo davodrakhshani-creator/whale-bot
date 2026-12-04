@@ -233,3 +233,20 @@ def gate(post, root, st, w, coin, side, entry_px, whale_px, usd, now):
         return True, " + ".join(parts)
     except Exception:
         return False, ""
+
+
+def btc_move(post, side, now):
+    """BTC 24h move in the direction of the trade, percent (None on data error)."""
+    try:
+        cs = _cc(post, "BTC", now)
+        p24 = _px_at(cs, now - 24 * H)
+        cur = cs[-1]["c"] if cs and isinstance(cs[-1], dict) and "c" in cs[-1] else None
+        if cur is None:
+            return None
+        cur = float(cur)
+        if not p24:
+            return None
+        d = 1 if side == "long" else -1
+        return 100 * d * (cur / float(p24) - 1)
+    except Exception:
+        return None

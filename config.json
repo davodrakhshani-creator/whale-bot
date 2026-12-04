@@ -120,7 +120,9 @@
       "model": "claude-sonnet-5-5",
       "daily_cap": 150
     },
-    "max_adds": 3,
+    "max_adds": 1,
+    "guard_btc_pct": 8.0,
+    "guard_margin_mult": 0.5,
     "new_trader_reserve": 150,
     "relay_topic": "wb-a234e11bd6f83bf99981",
     "close_batch": {
