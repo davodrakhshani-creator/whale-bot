@@ -1,5 +1,5 @@
 {
- "balance": 1427.7895348406655,
+ "balance": 1441.2212349970616,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LINK|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LINK|short",
@@ -14,53 +14,6 @@
    "lev": 5,
    "opened_at": 1796298968563,
    "whale_usd": 19046.33471,
-   "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|BTC|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|BTC|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "BTC",
-   "src": "BTC",
-   "side": "short",
-   "entry": 52053.87915,
-   "whale_px": 52191.37687782186,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796303506073,
-   "whale_usd": 19073.33868,
-   "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AVAX|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AVAX|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "AVAX",
-   "src": "AVAX",
-   "side": "short",
-   "entry": 6.18224477,
-   "whale_px": 6.199895898331938,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1796309081597,
-   "whale_usd": 10759.063175,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1796309555476
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 65.22492665,
-   "whale_px": 64.57732704038229,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796311133334,
-   "whale_usd": 35677.03587,
    "ai": null
   },
   "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|BTC|long": {
@@ -3550,6 +3503,65 @@
    "pnl": 0.15264345397656945,
    "closed_at": 1796347704546,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AVAX|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "AVAX",
+   "src": "AVAX",
+   "side": "short",
+   "entry": 6.18224477,
+   "whale_px": 6.199895898331938,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1796309081597,
+   "whale_usd": 10759.063175,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1796309555476,
+   "exit": 6.119635339999999,
+   "pnl": 4.613648587954581,
+   "closed_at": 1796369248200,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 65.22492665,
+   "whale_px": 64.57732704038229,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796311133334,
+   "whale_usd": 35677.03587,
+   "ai": null,
+   "exit": 63.62758255,
+   "pnl": 5.897444983999077,
+   "closed_at": 1796369248200,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|BTC|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "BTC",
+   "src": "BTC",
+   "side": "short",
+   "entry": 52053.87915,
+   "whale_px": 52191.37687782186,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796303506073,
+   "whale_usd": 19073.33868,
+   "ai": null,
+   "exit": 51398.915049999996,
+   "pnl": 2.9206065844422504,
+   "closed_at": 1796369248200,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -3576,18 +3588,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796369023203
  },
  "events": [
-  {
-   "t": 1796208039071,
-   "text": "کپی مجازی باز شد: a3b7 xyz:SNDK لانگ ورود 88.1284 (حجم نهنگ ~$7,774)"
-  },
-  {
-   "t": 1796209500140,
-   "text": "پله‌ی جدید: c6aa به BTC شورت اضافه کرد (~$17,117) ← ما هم 50$ اضافه کردیم؛ پله 2، مارجین کل 100$، میانگین ورود 59985.5"
-  },
-  {
-   "t": 1796209535797,
-   "text": "a3b7 به xyz:SNDK لانگ اضافه کرد (~$7,777) ولی پوزیشن ما الان در ضرره؛ اضافه‌کردن روی ضرر (میانگین‌گیری) نمی‌کنیم، فقط روی پوزیشن سودده پله می‌گیریم"
-  },
   {
    "t": 1796209920986,
    "text": "پله‌ی جدید: c6aa به BTC شورت اضافه کرد (~$9,522) ← ما هم 50$ اضافه کردیم؛ پله 3، مارجین کل 150$، میانگین ورود 59913.2"
@@ -4375,9 +4375,21 @@
   {
    "t": 1796369023203,
    "text": "کپی مجازی باز شد: f329 BTC لانگ ورود 51222.4 (حجم نهنگ ~$51,141)"
+  },
+  {
+   "t": 1796369248200,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa AVAX شورت سود/زیان +4.61$"
+  },
+  {
+   "t": 1796369248200,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa HYPE شورت سود/زیان +5.90$"
+  },
+  {
+   "t": 1796369248200,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa BTC شورت سود/زیان +2.92$"
   }
  ],
- "data_ts": 1796369051448,
+ "data_ts": 1796369248200,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -4504,7 +4516,13 @@
   "FOB7jIuh1P9m",
   "OpKS8lYbyzr3",
   "KOMGKRjTcph0",
-  "XN7KRRjhTojf"
+  "XN7KRRjhTojf",
+  "BCuBxswJNtY2",
+  "bfMSK5ctipfw",
+  "GeEd6ttN0k7k",
+  "qmhb5YUuSCmp",
+  "j7Km4OgytYht",
+  "eW7EOgukW32K"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
