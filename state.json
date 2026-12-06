@@ -1,21 +1,6 @@
 {
- "balance": 1377.8673300445053,
+ "balance": 1395.5992774605666,
  "open": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "PUMP",
-   "src": "PUMP",
-   "side": "short",
-   "entry": 0.0022413274,
-   "whale_px": 0.002241240291666292,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796527398462,
-   "whale_usd": 4239.868563,
-   "ai": null
-  },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|JUP|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|JUP|short",
    "tag": "c6aa",
@@ -29,36 +14,6 @@
    "lev": 5,
    "opened_at": 1796527490766,
    "whale_usd": 2385.3249299999998,
-   "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 61.12415725,
-   "whale_px": 61.1690536275579,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796527562583,
-   "whale_usd": 9535.64377,
-   "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "ENA",
-   "src": "ENA",
-   "side": "short",
-   "entry": 0.089643099,
-   "whale_px": 0.08961783890659193,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796527666450,
-   "whale_usd": 2334.27585,
    "ai": null
   }
  },
@@ -4041,6 +3996,63 @@
    "pnl": 5.898808873357962,
    "closed_at": 1796514591355,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 61.12415725,
+   "whale_px": 61.1690536275579,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796527562583,
+   "whale_usd": 9535.64377,
+   "ai": null,
+   "exit": 58.88015874999999,
+   "pnl": 8.953034515968769,
+   "closed_at": 1796540718349,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "ENA",
+   "src": "ENA",
+   "side": "short",
+   "entry": 0.089643099,
+   "whale_px": 0.08961783890659193,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796527666450,
+   "whale_usd": 2334.27585,
+   "ai": null,
+   "exit": 0.0879603802,
+   "pnl": 4.467828613611435,
+   "closed_at": 1796540718349,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "PUMP",
+   "src": "PUMP",
+   "side": "short",
+   "entry": 0.0022413274,
+   "whale_px": 0.002241240291666292,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796527398462,
+   "whale_usd": 4239.868563,
+   "ai": null,
+   "exit": 0.00220066,
+   "pnl": 4.311084286481306,
+   "closed_at": 1796540718349,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -4067,18 +4079,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796429891548
  },
  "events": [
-  {
-   "t": 1796460439657,
-   "text": "نگهبان بازار: بیت‌کوین ۲۴ ساعت گذشته 11.6٪ در جهت c6aa XRP رفته (ورود دیر بعد از حرکت تند) ← مارجین نصف (25$)"
-  },
-  {
-   "t": 1796460439657,
-   "text": "c6aa باز کرد XRP شورت (~$31,624) ← کپی نشد، فیلتر رفتار اشتباه: دیر وارد شده: کوین در ۲۴ ساعت اخیر از قبل ≥۷٪ در جهت معامله رفته بود (ته حرکت) (در 44٪ باخت‌های این کیف‌پول دیده شده، در 5٪ بردها)"
-  },
-  {
-   "t": 1796460499236,
-   "text": "نگهبان بازار: بیت‌کوین ۲۴ ساعت گذشته 11.5٪ در جهت c6aa XRP رفته (ورود دیر بعد از حرکت تند) ← مارجین نصف (25$)"
-  },
   {
    "t": 1796460499236,
    "text": "c6aa باز کرد XRP شورت (~$16,025) ← کپی نشد، فیلتر رفتار اشتباه: دیر وارد شده: کوین در ۲۴ ساعت اخیر از قبل ≥۷٪ در جهت معامله رفته بود (ته حرکت) (در 44٪ باخت‌های این کیف‌پول دیده شده، در 5٪ بردها)"
@@ -4866,9 +4866,21 @@
   {
    "t": 1796527841987,
    "text": "c6aa به PUMP شورت اضافه کرد (~$11,217) ولی پوزیشن ما الان در ضرره؛ اضافه‌کردن روی ضرر (میانگین‌گیری) نمی‌کنیم، فقط روی پوزیشن سودده پله می‌گیریم"
+  },
+  {
+   "t": 1796540718349,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa HYPE شورت سود/زیان +8.95$"
+  },
+  {
+   "t": 1796540718349,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa ENA شورت سود/زیان +4.47$"
+  },
+  {
+   "t": 1796540718349,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa PUMP شورت سود/زیان +4.31$"
   }
  ],
- "data_ts": 1796538938253,
+ "data_ts": 1796540718349,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -5022,7 +5034,20 @@
   "hgHG5x9NqBP5",
   "O37RQCTDHop7",
   "5RzKx6Bdkxae",
-  "WxjQKCN8goIx"
+  "WxjQKCN8goIx",
+  "rDv9eiBkDCmZ",
+  "Qa9VAVi6CWVo",
+  "yBHuBPj9nk3j",
+  "9bnlLuAeEqFR",
+  "7o2XV8MwAw6O",
+  "XlnyfeYxD1EG",
+  "mxM4uWGsCGKL",
+  "5xKF9OyjU1Bm",
+  "yTwubOcZfQzx",
+  "DUc0x7XdTRGo",
+  "xY4KhJi3dg00",
+  "lBSqkzuj4rGR",
+  "4Xb5TEdGp5iS"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
