@@ -1,5 +1,5 @@
 {
- "balance": 1363.563009694501,
+ "balance": 1372.0489461890847,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
@@ -15,23 +15,6 @@
    "opened_at": 1796554313141,
    "whale_usd": 7227.898163000001,
    "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 62.57272255,
-   "whale_px": 62.814794152431,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1796610054266,
-   "whale_usd": 25178.663870000004,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1796612288924
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LINK|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LINK|short",
@@ -4208,6 +4191,27 @@
    "pnl": -1.5469735907170294,
    "closed_at": 1796627611953,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 62.57272255,
+   "whale_px": 62.814794152431,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1796610054266,
+   "whale_usd": 25178.663870000004,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1796612288924,
+   "exit": 61.4544308,
+   "pnl": 8.48593649458365,
+   "closed_at": 1796643766569,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -4252,10 +4256,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796429891548
  },
  "events": [
-  {
-   "t": 1796480519681,
-   "text": "c6aa به MON شورت اضافه کرد ولی بیت‌کوین در ۲۴ ساعت گذشته 16.0٪ در همین جهت رفته (بازار تند)؛ نگهبان بازار پله‌ی جدید نمی‌دهد"
-  },
   {
    "t": 1796480653039,
    "text": "c6aa به MON شورت اضافه کرد ولی بیت‌کوین در ۲۴ ساعت گذشته 15.7٪ در همین جهت رفته (بازار تند)؛ نگهبان بازار پله‌ی جدید نمی‌دهد"
@@ -5051,9 +5051,13 @@
   {
    "t": 1796641939109,
    "text": "a3b7 به xyz:NVDA لانگ اضافه کرد (~$8,888) ولی پوزیشن ما الان در ضرره؛ اضافه‌کردن روی ضرر (میانگین‌گیری) نمی‌کنیم، فقط روی پوزیشن سودده پله می‌گیریم"
+  },
+  {
+   "t": 1796643766569,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa HYPE شورت سود/زیان +8.49$"
   }
  ],
- "data_ts": 1796642076331,
+ "data_ts": 1796643766569,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -5222,7 +5226,9 @@
   "DUc0x7XdTRGo",
   "xY4KhJi3dg00",
   "lBSqkzuj4rGR",
-  "4Xb5TEdGp5iS"
+  "4Xb5TEdGp5iS",
+  "Ji6S4orUMHYO",
+  "fJbHFV1S0umc"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
