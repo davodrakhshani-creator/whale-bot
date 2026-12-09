@@ -1,5 +1,5 @@
 {
- "balance": 1356.3362459228442,
+ "balance": 1400.6671329533624,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
@@ -62,23 +62,6 @@
    "opened_at": 1796821025730,
    "whale_usd": 6150.4227200000005,
    "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|STRK|long": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|STRK|long",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "STRK",
-   "src": "STRK",
-   "side": "long",
-   "entry": 0.041967586499999994,
-   "whale_px": 0.041635408352500826,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1796822209179,
-   "whale_usd": 19431.50776,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1796822679429
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short",
@@ -4442,6 +4425,27 @@
    "pnl": -10.409072026649483,
    "closed_at": 1796830743282,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|STRK|long",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "STRK",
+   "src": "STRK",
+   "side": "long",
+   "entry": 0.041967586499999994,
+   "whale_px": 0.041635408352500826,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1796822209179,
+   "whale_usd": 19431.50776,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1796822679429,
+   "exit": 0.045726278,
+   "pnl": 44.330887030518284,
+   "closed_at": 1796832073846,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -4486,10 +4490,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796429891548
  },
  "events": [
-  {
-   "t": 1796561123474,
-   "text": "c6aa باز کرد HYPE شورت (~$9,514) ← کپی نشد، فیلتر رفتار اشتباه: بعد از حرکت ≥۵٪ خلاف جهت معامله در ۲۴ ساعت اخیر وارد شده (مثلاً شورت بعد از ریزش بزرگ = شورتِ ته) (در 40٪ باخت‌های این کیف‌پول دیده شده، در 11٪ بردها)"
-  },
   {
    "t": 1796561186827,
    "text": "c6aa باز کرد JUP شورت (~$9,520) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
@@ -5285,9 +5285,13 @@
   {
    "t": 1796831671609,
    "text": "c6aa باز کرد GRASS شورت (~$2,049) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
+  },
+  {
+   "t": 1796832073846,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa STRK لانگ سود/زیان +44.33$"
   }
  ],
- "data_ts": 1796831694883,
+ "data_ts": 1796832073846,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -5471,7 +5475,11 @@
   "fE38xSLvASfU",
   "uGtmFkOcnDhL",
   "glwMqMx63Gfu",
-  "gx3XQmQddZ2n"
+  "gx3XQmQddZ2n",
+  "gXzyHKCwUoaf",
+  "Z5kTxnsE12Qs",
+  "RwQ8xKqsAvRN",
+  "C9AnPP8Cveg0"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
