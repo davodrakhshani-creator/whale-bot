@@ -1,5 +1,5 @@
 {
- "balance": 1400.6671329533624,
+ "balance": 1408.299325459149,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short",
@@ -77,23 +77,6 @@
    "opened_at": 1796822277679,
    "whale_usd": 3610.39128,
    "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "HYPE",
-   "src": "HYPE",
-   "side": "short",
-   "entry": 64.67959030000002,
-   "whale_px": 64.62822046603125,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1796822928848,
-   "whale_usd": 38085.11087999999,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1796823329435
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LTC|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|LTC|short",
@@ -4446,6 +4429,27 @@
    "pnl": 44.330887030518284,
    "closed_at": 1796832073846,
    "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|HYPE|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "HYPE",
+   "src": "HYPE",
+   "side": "short",
+   "entry": 64.67959030000002,
+   "whale_px": 64.62822046603125,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1796822928848,
+   "whale_usd": 38085.11087999999,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1796823329435,
+   "exit": 63.6340845,
+   "pnl": 7.632192505786594,
+   "closed_at": 1796835929678,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -4502,10 +4506,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796429891548
  },
  "events": [
-  {
-   "t": 1796561186827,
-   "text": "c6aa باز کرد JUP شورت (~$9,520) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
-  },
   {
    "t": 1796561170274,
    "text": "c6aa به ENA شورت اضافه کرد (~$4,548) ولی پوزیشن ما الان در ضرره؛ اضافه‌کردن روی ضرر (میانگین‌گیری) نمی‌کنیم، فقط روی پوزیشن سودده پله می‌گیریم"
@@ -5301,9 +5301,13 @@
   {
    "t": 1796832073846,
    "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa STRK لانگ سود/زیان +44.33$"
+  },
+  {
+   "t": 1796835929678,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa HYPE شورت سود/زیان +7.63$"
   }
  ],
- "data_ts": 1796834173440,
+ "data_ts": 1796835929678,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -5491,7 +5495,11 @@
   "gXzyHKCwUoaf",
   "Z5kTxnsE12Qs",
   "RwQ8xKqsAvRN",
-  "C9AnPP8Cveg0"
+  "C9AnPP8Cveg0",
+  "P99eDjGWzgqc",
+  "yBCIKPsX0t6O",
+  "HM6h29yoDO3g",
+  "EONl5FWnTAI2"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
