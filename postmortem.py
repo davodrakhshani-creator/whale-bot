@@ -190,7 +190,8 @@ def risky_tags(pmd, wtag, min_loss=3, gap=25):
         ln, wn = w["tags"].get(t, [0, 0])
         lp = 100 * ln / w["l"]
         wp = 100 * wn / w["w"] if w.get("w") else 0
-        if ln >= min_loss and lp - wp >= gap:
+        rate = ln / (ln + wn) if (ln + wn) else 0  # how often a trade carrying this tag lost
+        if ln >= min_loss and (lp - wp >= gap or (ln + wn >= 5 and rate >= 0.40 and rate >= 2 * w["l"] / (w["l"] + w["w"]))):
             out[t] = (round(lp), round(wp), ln)
     return out
 
