@@ -121,6 +121,8 @@
       "daily_cap": 150
     },
     "max_adds": 1,
+    "max_open": 6,
+    "max_same_side": 4,
     "guard_btc_pct": 8.0,
     "guard_margin_mult": 0.5,
     "new_trader_reserve": 150,

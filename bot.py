@@ -210,6 +210,13 @@ def open_paper(st, cfg, w, coin, side, avg_px, usd, now, marks, first=None):
     if avail < margin + reserve:
         log(st, now, f"{w['tag']} باز کرد {coin} {side} (~${usd:,.0f}) ولی مارجین آزاد کافی نبود (آزاد {avail:,.0f}$، لازم {margin:,.0f}$" + (f" + ذخیره‌ی تریدرهای جدید {reserve:,.0f}$" if reserve else "") + ")")
         return
+    mo, ms = S.get("max_open", 6), S.get("max_same_side", 4)
+    if mo and len(st["open"]) >= mo:
+        log_once(st, now, f"{w['tag']} باز کرد {coin} {'لانگ' if side == 'long' else 'شورت'} (~${usd:,.0f}) ولی سقف {mo} پوزیشن هم‌زمان پر بود؛ کپی نشد (کنترل ریسک)")
+        return
+    if ms and sum(1 for p in st["open"].values() if p["side"] == side) >= ms:
+        log_once(st, now, f"{w['tag']} باز کرد {coin} {'لانگ' if side == 'long' else 'شورت'} (~${usd:,.0f}) ولی از این جهت همین الان {ms} پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)")
+        return
     if S.get("behavior_filter", True):
         base_px = marks.get(coin) or avg_px
         blocked, why = postmortem.gate(post, ROOT, st, w, coin, side, base_px, avg_px, usd, now)
