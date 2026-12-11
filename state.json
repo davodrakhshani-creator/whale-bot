@@ -1,55 +1,6 @@
 {
- "balance": 1416.442219673018,
+ "balance": 1435.583093208871,
  "open": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|UNI|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|UNI|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "UNI",
-   "src": "UNI",
-   "side": "short",
-   "entry": 3.84244692,
-   "whale_px": 3.843437939100624,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1796812150401,
-   "whale_usd": 18027.204589999998,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1796813395224
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ASTER|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ASTER|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "ASTER",
-   "src": "ASTER",
-   "side": "short",
-   "entry": 0.39310203400000004,
-   "whale_px": 0.3952205834725614,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1796821025730,
-   "whale_usd": 8761.329000000002,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1796983499584
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "PUMP",
-   "src": "PUMP",
-   "side": "short",
-   "entry": 0.0024362689,
-   "whale_px": 0.002434090345529209,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1796822277679,
-   "whale_usd": 3610.39128,
-   "ai": null
-  },
   "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|BTC|long": {
    "key": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa|BTC|long",
    "tag": "1363",
@@ -4549,6 +4500,67 @@
    "pnl": 8.29446558266793,
    "closed_at": 1796966499238,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|UNI|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "UNI",
+   "src": "UNI",
+   "side": "short",
+   "entry": 3.84244692,
+   "whale_px": 3.843437939100624,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1796812150401,
+   "whale_usd": 18027.204589999998,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1796813395224,
+   "exit": 3.772081285,
+   "pnl": 8.706357454639859,
+   "closed_at": 1796991837559,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ASTER|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "ASTER",
+   "src": "ASTER",
+   "side": "short",
+   "entry": 0.39310203400000004,
+   "whale_px": 0.3952205834725614,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1796821025730,
+   "whale_usd": 8761.329000000002,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1796983499584,
+   "exit": 0.390867225,
+   "pnl": 2.392530445924962,
+   "closed_at": 1796991837559,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|PUMP|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "PUMP",
+   "src": "PUMP",
+   "side": "short",
+   "entry": 0.0024362689,
+   "whale_px": 0.002434090345529209,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1796822277679,
+   "whale_usd": 3610.39128,
+   "ai": null,
+   "exit": 0.0023557064999999997,
+   "pnl": 8.041985635288485,
+   "closed_at": 1796991837559,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -4593,18 +4605,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796429891548
  },
  "events": [
-  {
-   "t": 1796913283167,
-   "text": "9aa5 باز کرد xyz:SNDK شورت (~$15,269) ولی از این جهت همین الان 4 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
-  },
-  {
-   "t": 1796913277628,
-   "text": "9aa5 باز کرد xyz:MU شورت (~$18,226) ولی از این جهت همین الان 4 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
-  },
-  {
-   "t": 1796913290747,
-   "text": "9aa5 باز کرد BTC شورت (~$216,920) ولی از این جهت همین الان 4 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
-  },
   {
    "t": 1796913387858,
    "text": "9aa5 باز کرد xyz:SPCX شورت (~$14,929) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
@@ -5392,9 +5392,21 @@
   {
    "t": 1796989835263,
    "text": "9aa5 به HYPE شورت اضافه کرد (~$6,294) ولی پوزیشن ما الان در ضرره؛ اضافه‌کردن روی ضرر (میانگین‌گیری) نمی‌کنیم، فقط روی پوزیشن سودده پله می‌گیریم"
+  },
+  {
+   "t": 1796991837559,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa UNI شورت سود/زیان +8.71$"
+  },
+  {
+   "t": 1796991837559,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa ASTER شورت سود/زیان +2.39$"
+  },
+  {
+   "t": 1796991837559,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa PUMP شورت سود/زیان +8.04$"
   }
  ],
- "data_ts": 1796991649878,
+ "data_ts": 1796991837559,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -5584,7 +5596,13 @@
   "P99eDjGWzgqc",
   "yBCIKPsX0t6O",
   "HM6h29yoDO3g",
-  "EONl5FWnTAI2"
+  "EONl5FWnTAI2",
+  "GsjOGoHinSLX",
+  "qvzSYRpxPb08",
+  "kMK1KY2NPj55",
+  "Ey0CprvDWpXu",
+  "s0i5I2Dw3B6H",
+  "RZXja9P4AecI"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
