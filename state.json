@@ -1,5 +1,5 @@
 {
- "balance": 1427.403097773487,
+ "balance": 1449.1871400570983,
  "open": {
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|HYPE|short": {
    "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|HYPE|short",
@@ -46,38 +46,6 @@
    "lev": 5,
    "opened_at": 1797030420658,
    "whale_usd": 12677.58722,
-   "ai": null
-  },
-  "0xbd8a4f1170abd4fcb3422d60ea1d005eb2bddcf1|AAVE|long": {
-   "key": "0xbd8a4f1170abd4fcb3422d60ea1d005eb2bddcf1|AAVE|long",
-   "tag": "bd8a",
-   "group": "وین‌ریت",
-   "coin": "AAVE",
-   "src": "AAVE",
-   "side": "long",
-   "entry": 87.6442854,
-   "whale_px": 87.51950299999999,
-   "margin": 100,
-   "lev": 5,
-   "opened_at": 1797071055382,
-   "whale_usd": 8674.99191,
-   "ai": null,
-   "steps": 2,
-   "last_add": 1797071496429
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "NEAR",
-   "src": "NEAR",
-   "side": "short",
-   "entry": 2.514195515,
-   "whale_px": 2.514185437363702,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1797111957404,
-   "whale_usd": 2075.20866,
    "ai": null
   }
  },
@@ -4690,6 +4658,46 @@
    "pnl": 2.6651831702434343,
    "closed_at": 1797089393964,
    "reason": "whale"
+  },
+  {
+   "key": "0xbd8a4f1170abd4fcb3422d60ea1d005eb2bddcf1|AAVE|long",
+   "tag": "bd8a",
+   "group": "وین‌ریت",
+   "coin": "AAVE",
+   "src": "AAVE",
+   "side": "long",
+   "entry": 87.6442854,
+   "whale_px": 87.51950299999999,
+   "margin": 100,
+   "lev": 5,
+   "opened_at": 1797071055382,
+   "whale_usd": 8674.99191,
+   "ai": null,
+   "steps": 2,
+   "last_add": 1797071496429,
+   "exit": 91.28310685000001,
+   "pnl": 20.3090342792618,
+   "closed_at": 1797113605659,
+   "reason": "manual"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "NEAR",
+   "src": "NEAR",
+   "side": "short",
+   "entry": 2.514195515,
+   "whale_px": 2.514185437363702,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1797111957404,
+   "whale_usd": 2075.20866,
+   "ai": null,
+   "exit": 2.497098905,
+   "pnl": 1.4750080043496383,
+   "closed_at": 1797113605659,
+   "reason": "manual"
   }
  ],
  "pending": {
@@ -4722,14 +4730,6 @@
   "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9": 1796429891548
  },
  "events": [
-  {
-   "t": 1796918938462,
-   "text": "9aa5 باز کرد xyz:MU شورت (~$7,314) ولی از این جهت همین الان 4 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
-  },
-  {
-   "t": 1796919007521,
-   "text": "9aa5 باز کرد xyz:MU شورت (~$7,653) ولی از این جهت همین الان 4 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
-  },
   {
    "t": 1796919214664,
    "text": "9aa5 باز کرد xyz:MU شورت (~$4,543) ولی از این جهت همین الان 4 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
@@ -5521,9 +5521,17 @@
   {
    "t": 1797112009460,
    "text": "c6aa باز کرد PUMP شورت (~$2,440) ولی از این جهت همین الان 4 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
+  },
+  {
+   "t": 1797113605659,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): bd8a AAVE لانگ سود/زیان +20.31$"
+  },
+  {
+   "t": 1797113605659,
+   "text": "کپی مجازی بسته شد (دستی؛ تو بستی): c6aa NEAR شورت سود/زیان +1.48$"
   }
  ],
- "data_ts": 1797112065217,
+ "data_ts": 1797113605659,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -5721,7 +5729,13 @@
   "Ey0CprvDWpXu",
   "s0i5I2Dw3B6H",
   "RZXja9P4AecI",
-  "uDKrrs0eGTxg"
+  "uDKrrs0eGTxg",
+  "6nH3cxIxZklQ",
+  "ExsjUrZiDJUU",
+  "sM6j0Nb2TUTp",
+  "ZJgQ9I6bMK6N",
+  "T8kt349gx7WI",
+  "54f9L4kwKUeV"
  ],
  "close_batch_done": "2026-11-28-b",
  "adds": {
