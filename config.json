@@ -109,6 +109,24 @@
       "group": "تریدر جدید",
       "min_usd": 500,
       "copy": false
+    },
+    {
+      "tag": "a6ac",
+      "addr": "0xa6ac14e7e3f5861371d8d43f18e7f67eba63d02d",
+      "group": "تریدر جدید",
+      "min_usd": 500
+    },
+    {
+      "tag": "b70c",
+      "addr": "0xb70c32dc4a02dd77086248e5b3e6c47f764cac90",
+      "group": "تریدر جدید",
+      "min_usd": 500
+    },
+    {
+      "tag": "972d",
+      "addr": "0x972d521729c0d07b360ae470f03878fe405f0650",
+      "group": "تریدر جدید",
+      "min_usd": 500
     }
   ],
   "settings": {
