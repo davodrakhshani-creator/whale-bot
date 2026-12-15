@@ -742,7 +742,7 @@ def main():
     RISK_HIST.update(hist.get("wallets", {}))
     prev = load(DATA_F, None)
     marks = marks_now()
-    live = {w["addr"] for w in cfg["wallets"]}
+    live = {w["addr"] for w in cfg["wallets"] if w.get("copy", True)}
     for k in [k for k in st["open"] if k.split("|")[0] not in live]:  # wallet removed from config: close its paper copies at the current price
         p = st["open"][k]
         close_paper(st, k, marks.get(p["coin"]) or p["entry"], now, "removed")

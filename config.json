@@ -8,7 +8,8 @@
     {
       "addr": "0xf382f419448b471da26225c4f849bb240be5578c",
       "tag": "f382",
-      "group": "نهنگ"
+      "group": "نهنگ",
+      "copy": false
     },
     {
       "addr": "0x9aa589355bf745db9784c8ef3c646360f11b58af",
@@ -38,12 +39,14 @@
     {
       "addr": "0x7256bdc5b2dce2600f79b1fd1469e80357936e98",
       "tag": "7256",
-      "group": "وین‌ریت"
+      "group": "وین‌ریت",
+      "copy": false
     },
     {
       "addr": "0xbd8a4f1170abd4fcb3422d60ea1d005eb2bddcf1",
       "tag": "bd8a",
-      "group": "وین‌ریت"
+      "group": "وین‌ریت",
+      "copy": false
     },
     {
       "addr": "0xbb160cb61e694570f9d570f9fcde7c61dd2143ad",
@@ -97,13 +100,15 @@
       "addr": "0x13639fb4a6ba5de085420b998493cc1b6911e5aa",
       "tag": "1363",
       "group": "تریدر جدید",
-      "min_usd": 500
+      "min_usd": 500,
+      "copy": false
     },
     {
       "addr": "0xf3297d354b7a8c594a54154c7dc03d924b6c87c9",
       "tag": "f329",
       "group": "تریدر جدید",
-      "min_usd": 500
+      "min_usd": 500,
+      "copy": false
     }
   ],
   "settings": {
