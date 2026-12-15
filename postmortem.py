@@ -7,6 +7,8 @@ OUT_NAME = "postmortem.json"
 PER_RUN = 20
 VER = 4          # bump to force re-analysis of old rows
 LATE_RUN = 7.0   # % the coin already moved in OUR direction over the prior 24h (late entry into an extended move)
+GLOBAL_RUN24 = 7.0
+GLOBAL_RUN4 = 3.0
 AGAINST = -5.0   # % move against our direction over the prior 24h that counts as "against the trend"
 
 TAG_FA = {
@@ -209,12 +211,19 @@ def gate(post, root, st, w, coin, side, entry_px, whale_px, usd, now):
     """Return (block, text). Fail-open: any data problem means 'copy as usual'."""
     try:
         pmd = _load(root)
-        risky = risky_tags(pmd, w["tag"])
-        if not risky:
-            return False, ""
         d = 1 if side == "long" else -1
         cs = _cc(post, coin, now)
         p4, p24 = _px_at(cs, now - 4 * H), _px_at(cs, now - 24 * H)
+        # global rule (all wallets, from 240 closed trades): entering after the price already ran in our direction loses more than it wins
+        g24 = 100 * d * (entry_px / p24 - 1) if p24 else 0
+        g4 = 100 * d * (entry_px / p4 - 1) if p4 else 0
+        if g24 >= GLOBAL_RUN24:
+            return True, f"ورود دیر: قیمت در ۲۴ ساعت گذشته {g24:.1f}٪ در همین جهت رفته؛ در تاریخچه‌ی همه‌ی کیف‌پول‌ها این‌جور ورودها ۵۷٪ باخت داشتند (۲۳ ترید، جمعاً −149$)"
+        if g4 > GLOBAL_RUN4:
+            return True, f"دنبال‌کردن حرکت: قیمت در ۴ ساعت گذشته {g4:.1f}٪ در همین جهت رفته؛ این‌جور ورودها ۵۰٪ باخت داشتند (۲۰ ترید، جمعاً −103$)"
+        risky = risky_tags(pmd, w["tag"])
+        if not risky:
+            return False, ""
         now_tags = []
         if "against_24h" in risky and p24 and 100 * d * (entry_px / p24 - 1) < AGAINST: now_tags.append("against_24h")
         if "late_in_run" in risky and p24 and 100 * d * (entry_px / p24 - 1) >= LATE_RUN: now_tags.append("late_in_run")
