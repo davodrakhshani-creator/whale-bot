@@ -1,5 +1,5 @@
 {
- "balance": 1454.9604489503563,
+ "balance": 1439.6200272419055,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRX|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRX|short",
@@ -46,21 +46,6 @@
    "lev": 5,
    "opened_at": 1797440687248,
    "whale_usd": 11556.68606,
-   "ai": null
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ETH|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ETH|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "ETH",
-   "src": "ETH",
-   "side": "short",
-   "entry": 1358.5423150000001,
-   "whale_px": 1358.828564473431,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1797460569580,
-   "whale_usd": 26793.653400000007,
    "ai": null
   },
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|BTC|short": {
@@ -5331,6 +5316,25 @@
    "pnl": -30.22179073262219,
    "closed_at": 1797505959483,
    "reason": "stop"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ETH|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "ETH",
+   "src": "ETH",
+   "side": "short",
+   "entry": 1358.5423150000001,
+   "whale_px": 1358.828564473431,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1797460569580,
+   "whale_usd": 26793.653400000007,
+   "ai": null,
+   "exit": 1440.682075,
+   "pnl": -15.340421708450757,
+   "closed_at": 1797506498484,
+   "reason": "stop"
   }
  ],
  "pending": {
@@ -5366,10 +5370,6 @@
   "0x972d521729c0d07b360ae470f03878fe405f0650": 1797503465543
  },
  "events": [
-  {
-   "t": 1797380124116,
-   "text": "کپی مجازی بسته شد (نهنگ بست): c6aa DOGE شورت سود/زیان +5.62$"
-  },
   {
    "t": 1797387001839,
    "text": "کپی مجازی بسته شد (نهنگ بست): c6aa WLD شورت سود/زیان +9.89$"
@@ -6165,9 +6165,13 @@
   {
    "t": 1797505959483,
    "text": "کپی مجازی بسته شد (استاپ): 9aa5 ETH شورت سود/زیان -30.22$"
+  },
+  {
+   "t": 1797506498484,
+   "text": "کپی مجازی بسته شد (استاپ): c6aa ETH شورت سود/زیان -15.34$"
   }
  ],
- "data_ts": 1797506159193,
+ "data_ts": 1797506498484,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -6188,7 +6192,8 @@
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ONDO|short": 1797484079555,
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|XPL|short": 1797493584426,
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|BTC|short": 1797503550143,
-  "0x9aa589355bf745db9784c8ef3c646360f11b58af|ETH|short": 1797505959483
+  "0x9aa589355bf745db9784c8ef3c646360f11b58af|ETH|short": 1797505959483,
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ETH|short": 1797506498484
  },
  "relay_done": [
   "C723A688wiCA",
