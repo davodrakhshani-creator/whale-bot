@@ -1,5 +1,5 @@
 {
- "balance": 1428.8539413906526,
+ "balance": 1413.4944655102636,
  "open": {
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRX|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRX|short",
@@ -34,21 +34,6 @@
    "ai": null,
    "steps": 2,
    "last_add": 1797472274528
-  },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "ENA",
-   "src": "ENA",
-   "side": "short",
-   "entry": 0.113985794,
-   "whale_px": 0.1140165260136959,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1797518166118,
-   "whale_usd": 12037.7508,
-   "ai": null
   },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|xyz:GOOGL|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|xyz:GOOGL|short",
@@ -5603,6 +5588,25 @@
    "pnl": -15.207047027298822,
    "closed_at": 1797621589739,
    "reason": "stop"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "ENA",
+   "src": "ENA",
+   "side": "short",
+   "entry": 0.113985794,
+   "whale_px": 0.1140165260136959,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1797518166118,
+   "whale_usd": 12037.7508,
+   "ai": null,
+   "exit": 0.120886255,
+   "pnl": -15.359475880389086,
+   "closed_at": 1797638784173,
+   "reason": "stop"
   }
  ],
  "pending": {
@@ -5632,10 +5636,6 @@
   "0x972d521729c0d07b360ae470f03878fe405f0650": 1797612398259
  },
  "events": [
-  {
-   "t": 1797422373272,
-   "text": "9aa5 باز کرد ETH شورت (~$14,150) ولی از این جهت همین الان 8 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
-  },
   {
    "t": 1797423056754,
    "text": "9aa5 باز کرد ETH شورت (~$12,735) ولی از این جهت همین الان 8 پوزیشن باز داریم؛ سقف جهت پر بود، کپی نشد (اگر بازار برگردد همه با هم ضرر نکنیم)"
@@ -6431,9 +6431,13 @@
   {
    "t": 1797624236647,
    "text": "b70c باز کرد xyz:ANT شورت (~$14,748) ولی این پوزیشن قبلاً بسته/استاپ شده بود؛ تا خروج کامل نهنگ دوباره کپی نمی‌شه"
+  },
+  {
+   "t": 1797638784173,
+   "text": "کپی مجازی بسته شد (استاپ): c6aa ENA شورت سود/زیان -15.36$"
   }
  ],
- "data_ts": 1797638493677,
+ "data_ts": 1797638784173,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -6456,7 +6460,8 @@
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|ETH|short": 1797505959483,
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|xyz:NVDA|short": 1797524511837,
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|xyz:CRCL|short": 1797605176568,
-  "0xb70c32dc4a02dd77086248e5b3e6c47f764cac90|xyz:ANT|short": 1797621589739
+  "0xb70c32dc4a02dd77086248e5b3e6c47f764cac90|xyz:ANT|short": 1797621589739,
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ENA|short": 1797638784173
  },
  "relay_done": [
   "C723A688wiCA",
