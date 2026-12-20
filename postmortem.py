@@ -157,7 +157,7 @@ def run(post, st, root, now):
             b = be_tot.setdefault(k, {"pnl": 0.0, "n": 0})
             b["pnl"] = round(b["pnl"] + v, 2); b["n"] += 1
     be_tot["orig"] = {"pnl": round(sum(r["pnl"] for r in ok if r["f"].get("be")), 2), "n": sum(1 for r in ok if r["f"].get("be"))}
-    out = {"updated": now, "be": be_tot, "done": len(ok), "total": len(closed), "tagfa": TAG_FA, "wallets": wallets, "rows": rl[:400]}
+    out = {"updated": now, "be": be_tot, "done": len(ok), "total": len(closed), "tagfa": TAG_FA, "wallets": wallets, "ctx_rules": learn_rules(rl), "rows": rl[:400]}
     tmp = path + ".tmp"
     json.dump(out, open(tmp, "w"), ensure_ascii=False)
     os.replace(tmp, path)
@@ -180,6 +180,48 @@ def _load(root):
     except Exception:
         pass
     return _pm_cache["d"]
+
+
+CTX_FEATS = ("btc24", "pre24", "pre4")
+CTX_GRID = (-8, -5, -3, -2, -1, 0, 1, 2, 3, 4, 6, 8)
+
+
+def learn_rules(rows, min_block=4, min_loss=0.6, min_save=25.0):
+    """Per wallet+side: find market-context conditions (BTC 24h move, coin 24h / 4h move, all signed in the trade's direction)
+    under which that wallet's copied trades mostly lost. Returns {"tag|side": [rule,...]} with at most 2 rules each."""
+    by = {}
+    for r in rows:
+        if r.get("reason") == "removed" or not r.get("f"):
+            continue
+        by.setdefault((r["tag"], r["side"]), []).append(r)
+    out = {}
+    for (tag, side), rs in by.items():
+        if len(rs) < 8:
+            continue
+        cands = []
+        for f in CTX_FEATS:
+            for t in CTX_GRID:
+                for op in (">=", "<="):
+                    blk = [r for r in rs if r["f"].get(f) is not None and (r["f"][f] >= t if op == ">=" else r["f"][f] <= t)]
+                    n = len(blk)
+                    if n < min_block:
+                        continue
+                    l = sum(r["pnl"] < 0 for r in blk)
+                    pn = sum(r["pnl"] for r in blk)
+                    rest = [r for r in rs if r not in blk]
+                    base = sum(r["pnl"] < 0 for r in rest) / len(rest) if rest else 0
+                    if l / n >= min_loss and -pn >= min_save and l / n - base >= 0.25:
+                        cands.append((-pn, {"f": f, "op": op, "t": t, "n": n, "l": l, "pnl": round(pn, 1)}))
+        cands.sort(key=lambda x: -x[0])
+        picked = []
+        for _, c in cands:
+            if all(p["f"] != c["f"] for p in picked):
+                picked.append(c)
+            if len(picked) == 2:
+                break
+        if picked:
+            out[f"{tag}|{side}"] = picked
+    return out
 
 
 def risky_tags(pmd, wtag, min_loss=3, gap=25):
@@ -221,6 +263,22 @@ def gate(post, root, st, w, coin, side, entry_px, whale_px, usd, now):
             return True, f"ورود دیر: قیمت در ۲۴ ساعت گذشته {g24:.1f}٪ در همین جهت رفته؛ در تاریخچه‌ی همه‌ی کیف‌پول‌ها این‌جور ورودها ۵۷٪ باخت داشتند (۲۳ ترید، جمعاً −149$)"
         if g4 > GLOBAL_RUN4:
             return True, f"دنبال‌کردن حرکت: قیمت در ۴ ساعت گذشته {g4:.1f}٪ در همین جهت رفته؛ این‌جور ورودها ۵۰٪ باخت داشتند (۲۰ ترید، جمعاً −103$)"
+        # per-wallet market-context rules learned from this wallet's own past results (btc24 / pre24 / pre4, signed in the trade's direction)
+        rules = (pmd or {}).get("ctx_rules", {}).get(f"{w['tag']}|{side}", [])
+        if rules:
+            vals = {"pre24": g24, "pre4": g4}
+            if any(r["f"] == "btc24" for r in rules) and coin != "BTC":
+                vals["btc24"] = btc_move(post, side, now)
+            elif coin == "BTC":
+                vals["btc24"] = g24
+            names = {"btc24": "بیت‌کوین در ۲۴ ساعت گذشته", "pre24": "خود سکه در ۲۴ ساعت گذشته", "pre4": "خود سکه در ۴ ساعت گذشته"}
+            for r in rules:
+                v = vals.get(r["f"])
+                if v is None:
+                    continue
+                if (v >= r["t"]) if r["op"] == ">=" else (v <= r["t"]):
+                    cmp = "حداقل" if r["op"] == ">=" else "حداکثر"
+                    return True, f"رفتار اشتباه {w['tag']} در {'شورت' if side == 'short' else 'لانگ'}: وقتی {names[r['f']]} {cmp} {r['t']}٪ در جهت پوزیشن حرکت کرده (الان {v:.1f}٪)، {r['l']} از {r['n']} ترید این کیف‌پول باخته (جمعاً {r['pnl']}$)"
         risky = risky_tags(pmd, w["tag"])
         if not risky:
             return False, ""
