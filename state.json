@@ -1,5 +1,5 @@
 {
- "balance": 1325.2116135372803,
+ "balance": 1309.964172761718,
  "open": {
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|VVV|long": {
    "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|VVV|long",
@@ -76,21 +76,6 @@
    "whale_usd": 999.78492,
    "ai": null
   },
-  "0xa6ac14e7e3f5861371d8d43f18e7f67eba63d02d|BTC|short": {
-   "key": "0xa6ac14e7e3f5861371d8d43f18e7f67eba63d02d|BTC|short",
-   "tag": "a6ac",
-   "group": "تریدر جدید",
-   "coin": "BTC",
-   "src": "BTC",
-   "side": "short",
-   "entry": 45197.93655,
-   "whale_px": 45153.0,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1797945934877,
-   "whale_usd": 45153.0,
-   "ai": null
-  },
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ASTER|short": {
    "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|ASTER|short",
    "tag": "c6aa",
@@ -108,24 +93,6 @@
   }
  },
  "closed": [
-  {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|AAVE|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "AAVE",
-   "src": "AAVE",
-   "side": "short",
-   "entry": 106.02318350000002,
-   "whale_px": 102.51340518179833,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1795443409617,
-   "whale_usd": 65918.16979999999,
-   "exit": 97.4732332,
-   "pnl": 19.935567759220366,
-   "closed_at": 1795462806738,
-   "reason": "whale"
-  },
   {
    "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|ZEC|short",
    "tag": "9aa5",
@@ -5851,6 +5818,25 @@
    "pnl": -17.759442429949832,
    "closed_at": 1797973811524,
    "reason": "stop"
+  },
+  {
+   "key": "0xa6ac14e7e3f5861371d8d43f18e7f67eba63d02d|BTC|short",
+   "tag": "a6ac",
+   "group": "تریدر جدید",
+   "coin": "BTC",
+   "src": "BTC",
+   "side": "short",
+   "entry": 45197.93655,
+   "whale_px": 45153.0,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1797945934877,
+   "whale_usd": 45153.0,
+   "ai": null,
+   "exit": 47913.869849999995,
+   "pnl": -15.247440775562335,
+   "closed_at": 1797975048202,
+   "reason": "stop"
   }
  ],
  "pending": {
@@ -5886,10 +5872,6 @@
   "0x972d521729c0d07b360ae470f03878fe405f0650": 1797928172797
  },
  "events": [
-  {
-   "t": 1797878096463,
-   "text": "9aa5 باز کرد ZEC شورت (~$4,464) ← کپی نشد، فیلتر رفتار اشتباه: رفتار اشتباه 9aa5 در شورت: وقتی بیت‌کوین در ۲۴ ساعت گذشته حداقل -1٪ در جهت پوزیشن حرکت کرده (الان 4.1٪)، 7 از 9 ترید این کیف‌پول باخته (جمعاً -110.2$)"
-  },
   {
    "t": 1797878218485,
    "text": "9aa5 باز کرد STRK شورت (~$2,251) ← کپی نشد، فیلتر رفتار اشتباه: رفتار اشتباه 9aa5 در شورت: وقتی بیت‌کوین در ۲۴ ساعت گذشته حداقل -1٪ در جهت پوزیشن حرکت کرده (الان 4.1٪)، 7 از 9 ترید این کیف‌پول باخته (جمعاً -110.2$)"
@@ -6685,9 +6667,13 @@
   {
    "t": 1797973811524,
    "text": "کپی مجازی بسته شد (استاپ): c6aa GRASS شورت سود/زیان -17.76$"
+  },
+  {
+   "t": 1797975048202,
+   "text": "کپی مجازی بسته شد (استاپ): a6ac BTC شورت سود/زیان -15.25$"
   }
  ],
- "data_ts": 1797974382479,
+ "data_ts": 1797975048202,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -6710,7 +6696,8 @@
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|NEAR|short": 1797643833086,
   "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|xyz:GOOGL|short": 1797819614528,
   "0xb70c32dc4a02dd77086248e5b3e6c47f764cac90|HYPE|short": 1797973507522,
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|GRASS|short": 1797973811524
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|GRASS|short": 1797973811524,
+  "0xa6ac14e7e3f5861371d8d43f18e7f67eba63d02d|BTC|short": 1797975048202
  },
  "relay_done": [
   "C723A688wiCA",
