@@ -157,7 +157,7 @@ def run(post, st, root, now):
             b = be_tot.setdefault(k, {"pnl": 0.0, "n": 0})
             b["pnl"] = round(b["pnl"] + v, 2); b["n"] += 1
     be_tot["orig"] = {"pnl": round(sum(r["pnl"] for r in ok if r["f"].get("be")), 2), "n": sum(1 for r in ok if r["f"].get("be"))}
-    out = {"updated": now, "be": be_tot, "done": len(ok), "total": len(closed), "tagfa": TAG_FA, "wallets": wallets, "ctx_rules": learn_rules(rl), "rows": rl[:400]}
+    out = {"updated": now, "be": be_tot, "done": len(ok), "total": len(closed), "tagfa": TAG_FA, "wallets": wallets, "ctx_rules": learn_rules(rl), "weak": weak_stats(rl), "rows": rl[:400]}
     tmp = path + ".tmp"
     json.dump(out, open(tmp, "w"), ensure_ascii=False)
     os.replace(tmp, path)
@@ -180,6 +180,19 @@ def _load(root):
     except Exception:
         pass
     return _pm_cache["d"]
+
+
+def weak_stats(rows):
+    """Per wallet: [trades, losses, net pnl] of copies entered with a small whale order (weak_conviction)."""
+    out = {}
+    for r in rows:
+        if r.get("reason") == "removed" or "weak_conviction" not in r.get("tags", []):
+            continue
+        x = out.setdefault(r["tag"], [0, 0, 0.0])
+        x[0] += 1
+        x[1] += r["pnl"] < 0
+        x[2] = round(x[2] + r["pnl"], 1)
+    return out
 
 
 CTX_FEATS = ("btc24", "pre24", "pre4")
@@ -279,6 +292,15 @@ def gate(post, root, st, w, coin, side, entry_px, whale_px, usd, now):
                 if (v >= r["t"]) if r["op"] == ">=" else (v <= r["t"]):
                     cmp = "حداقل" if r["op"] == ">=" else "حداکثر"
                     return True, f"رفتار اشتباه {w['tag']} در {'شورت' if side == 'short' else 'لانگ'}: وقتی {names[r['f']]} {cmp} {r['t']}٪ در جهت پوزیشن حرکت کرده (الان {v:.1f}٪)، {r['l']} از {r['n']} ترید این کیف‌پول باخته (جمعاً {r['pnl']}$)"
+        # small-order rule: whale entering with <50% of its usual size = low conviction. Blocked unless this wallet's own history says otherwise.
+        vv = [c["whale_usd"] for c in st.get("closed", []) if c["tag"] == w["tag"] and c.get("whale_usd")]
+        med0 = statistics.median(vv) if len(vv) >= 5 else None
+        if med0 and usd < 0.5 * med0:
+            ws = (pmd or {}).get("weak", {}).get(w["tag"])
+            if ws is None or ws[0] < 8 or ws[2] < 0:
+                n_, l_, p_ = ws if ws else (0, 0, 0)
+                hist = f"در تاریخچه‌ی این کیف‌پول {l_} از {n_} ترید این‌جوری باخته (جمعاً {p_}$)" if n_ else "این کیف‌پول هنوز تاریخچه‌ی کافی ندارد؛ در کل کیف‌پول‌ها این‌جور ورودها ۴۴٪ باخت داشتند (۷۲ ترید، −۱۰۲$)"
+                return True, f"اعتماد کم: نهنگ فقط ~${usd:,.0f} وارد شد (کمتر از نصف حجم معمولش ~${med0:,.0f}) — {hist}"
         risky = risky_tags(pmd, w["tag"])
         if not risky:
             return False, ""
