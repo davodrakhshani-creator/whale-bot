@@ -1,5 +1,5 @@
 {
- "balance": 1226.4305313295686,
+ "balance": 1210.876869772479,
  "open": {
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|VVV|long": {
    "key": "0x9aa589355bf745db9784c8ef3c646360f11b58af|VVV|long",
@@ -144,21 +144,6 @@
    "steps": 2,
    "last_add": 1798617373384
   },
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|CC|short": {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|CC|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "CC",
-   "src": "CC",
-   "side": "short",
-   "entry": 0.09468458610000001,
-   "whale_px": 0.09452750392583481,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1798664804427,
-   "whale_usd": 2997.7507319999995,
-   "ai": null
-  },
   "0xa6ac14e7e3f5861371d8d43f18e7f67eba63d02d|BTC|short": {
    "key": "0xa6ac14e7e3f5861371d8d43f18e7f67eba63d02d|BTC|short",
    "tag": "a6ac",
@@ -176,24 +161,6 @@
   }
  },
  "closed": [
-  {
-   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|TRX|short",
-   "tag": "c6aa",
-   "group": "نهنگ",
-   "coin": "TRX",
-   "src": "TRX",
-   "side": "short",
-   "entry": 0.310856715,
-   "whale_px": 0.30939876090423035,
-   "margin": 50,
-   "lev": 5,
-   "opened_at": 1795442928589,
-   "whale_usd": 6597.0003799999995,
-   "exit": 0.304001173,
-   "pnl": 5.2884260168708215,
-   "closed_at": 1795621073727,
-   "reason": "whale"
-  },
   {
    "key": "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|BTC|short",
    "tag": "c191",
@@ -5954,6 +5921,25 @@
    "pnl": -0.10383065317135473,
    "closed_at": 1798654805930,
    "reason": "whale"
+  },
+  {
+   "key": "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|CC|short",
+   "tag": "c6aa",
+   "group": "نهنگ",
+   "coin": "CC",
+   "src": "CC",
+   "side": "short",
+   "entry": 0.09468458610000001,
+   "whale_px": 0.09452750392583481,
+   "margin": 50,
+   "lev": 5,
+   "opened_at": 1798664804427,
+   "whale_usd": 2997.7507319999995,
+   "ai": null,
+   "exit": 0.10049013799999999,
+   "pnl": -15.553661557089445,
+   "closed_at": 1798679363463,
+   "reason": "stop"
   }
  ],
  "pending": {
@@ -5964,7 +5950,7 @@
   }
  },
  "last_seen": {
-  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75": 1798679276949,
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75": 1798679359723,
   "0xf382f419448b471da26225c4f849bb240be5578c": 1795988159565,
   "0x9aa589355bf745db9784c8ef3c646360f11b58af": 1798679152191,
   "0x9946e6adf95809a5fc9b7f6f9f887c98e0000852": 1795371179100,
@@ -5983,10 +5969,6 @@
   "0x972d521729c0d07b360ae470f03878fe405f0650": 1798649565844
  },
  "events": [
-  {
-   "t": 1798401989051,
-   "text": "9aa5 باز کرد xyz:AAPL شورت (~$2,665) ولی سقف 12 پوزیشن هم‌زمان پر بود؛ کپی نشد (کنترل ریسک)"
-  },
   {
    "t": 1798403589318,
    "text": "9aa5 باز کرد xyz:AAPL شورت (~$2,133) ولی سقف 12 پوزیشن هم‌زمان پر بود؛ کپی نشد (کنترل ریسک)"
@@ -6782,9 +6764,13 @@
   {
    "t": 1798677302299,
    "text": "کپی مجازی باز شد: a6ac BTC شورت ورود 50877.2 (حجم نهنگ ~$50,887)"
+  },
+  {
+   "t": 1798679363463,
+   "text": "کپی مجازی بسته شد (استاپ): c6aa CC شورت سود/زیان -15.55$"
   }
  ],
- "data_ts": 1798679277369,
+ "data_ts": 1798679363463,
  "started": 1795416439329,
  "stopped": {
   "0xc1914d36f97dc5557e4df26cbdab98e9c988ef37|PURR|short": 1795641133627,
@@ -6810,7 +6796,8 @@
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|STRK|long": 1798414142898,
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|ONDO|long": 1798414427311,
   "0x9aa589355bf745db9784c8ef3c646360f11b58af|HYPE|long": 1798566289413,
-  "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:MU|long": 1798577596592
+  "0x9aa589355bf745db9784c8ef3c646360f11b58af|xyz:MU|long": 1798577596592,
+  "0xc6aa7b1f1dbe24ca2f12c193b60eb05230270e75|CC|short": 1798679363463
  },
  "relay_done": [
   "C723A688wiCA",
